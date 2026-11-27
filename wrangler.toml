@@ -1,0 +1,16 @@
+name = "ebo1"
+pages_build_output_dir = "."
+compatibility_date = "2026-07-02"
+compatibility_flags = ["nodejs_compat"]
+
+# ⚠️ Variables de entorno — configuradas con `wrangler pages secret put <NAME>`.
+#    Nunca pongas valores reales en este archivo ni en .dev.vars desplegables.
+#    .dev.vars SOLO se usa en local (dev) y está excluido del deploy vía .assetsignore.
+#    ADMIN_TOKEN = (rotado el 03/08/2026 → wrangler pages secret put ADMIN_TOKEN)
+#    MAILJET_API_KEY / MAILJET_SECRET_KEY / MAILJET_LIST_ID = (secrets Mailjet)
+#    SPOTIFY_CLIENT_ID / SPOTIFY_CLIENT_SECRET = (Spotify Dashboard — pendiente de rotar)
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ebo-db"
+database_id = "4a1d44e8-fc06-442d-9372-42be07762e94"

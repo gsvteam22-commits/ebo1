@@ -1,0 +1,7 @@
+# Wrangler / Node
+.wrangler
+node_modules
+
+# Secretos: nunca al repositorio
+.dev.vars
+.env*

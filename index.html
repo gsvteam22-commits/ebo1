@@ -1,0 +1,1797 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Efecto Buena Onda · Revista de cultura urbana en el mundo</title>
+<!-- TODO: Activar tras crear sociedad — meta name="description" content="Música, estilo, arte y entrevistas de las ciudades que cubrimos, contados por quienes los viven. Agenda cultural por ciudad y boletín semanal gratis." -->
+<meta name="description" content="Música, estilo, arte y entrevistas de las ciudades que cubrimos, contados por quienes los viven. Agenda cultural por ciudad y reportajes a pie de calle.">
+<meta name="theme-color" content="#1D3C4E">
+<link rel="canonical" href="https://efectobuenaonda.com/">
+<!-- Open Graph / Twitter -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Efecto Buena Onda">
+<meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://efectobuenaonda.com/">
+<meta property="og:title" content="Efecto Buena Onda · Revista de cultura urbana en el mundo">
+<!-- TODO: Activar tras crear sociedad — meta property="og:description" content="Música, estilo, arte y entrevistas de las ciudades que cubrimos, contados por quienes los viven. Agenda cultural por ciudad y boletín semanal gratis." -->
+<meta property="og:description" content="Música, estilo, arte y entrevistas de las ciudades que cubrimos, contados por quienes los viven. Agenda cultural por ciudad y reportajes a pie de calle.">
+<meta property="og:image" content="https://efectobuenaonda.com/img/og-home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Efecto Buena Onda, revista de cultura urbana con base en Barcelona y reportajes de ciudades de todo el mundo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Efecto Buena Onda · Revista de cultura urbana en el mundo">
+<!-- TODO: Activar tras crear sociedad — meta name="twitter:description" content="Música, estilo, arte y entrevistas de las ciudades que cubrimos, contados por quienes los viven. Agenda cultural por ciudad y boletín semanal gratis." -->
+<meta name="twitter:description" content="Música, estilo, arte y entrevistas de las ciudades que cubrimos, contados por quienes los viven. Agenda cultural por ciudad y reportajes a pie de calle.">
+<meta name="twitter:image" content="https://efectobuenaonda.com/img/og-home.jpg">
+<link rel="icon" type="image/svg+xml" href="img/ebo-logo-petroleo.svg">
+<link rel="icon" type="image/png" sizes="2048x2048" href="img/ebo-logo-petroleo.png">
+
+<!-- Datos estructurados: revista + buscador -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "NewsMediaOrganization",
+      "@id": "https://efectobuenaonda.com/#org",
+      "name": "Efecto Buena Onda",
+      "alternateName": "EBO",
+      "url": "https://efectobuenaonda.com/",
+      "sameAs": [
+        "https://www.instagram.com/efectobuenaonda/",
+        "https://www.tiktok.com/@efectobuenaonda",
+        "https://www.youtube.com/@efectobuenaonda",
+        "https://open.spotify.com/user/efectobuenaonda"
+      ],
+      "logo": "https://efectobuenaonda.com/img/ebo-logo-petroleo.png",
+      "email": "hola@efectobuenaonda.com",
+      "description": "Revista independiente de cultura urbana con sede en Barcelona y reportajes, entrevistas y agenda en ciudades de todo el mundo.",
+      "address": { "@type": "PostalAddress", "addressLocality": "Barcelona", "addressCountry": "ES" },
+      "areaServed": [
+        { "@type": "Country", "name": "España" },
+        { "@type": "Country", "name": "México" },
+        { "@type": "Country", "name": "Argentina" },
+        { "@type": "Country", "name": "Portugal" },
+        { "@type": "Country", "name": "Alemania" },
+        { "@type": "Country", "name": "Reino Unido" },
+        { "@type": "Country", "name": "Colombia" },
+        { "@type": "Country", "name": "Japón" },
+        { "@type": "Country", "name": "Nigeria" }
+      ],
+      "knowsAbout": [
+        "Cultura urbana",
+        "Música en directo",
+        "Estilo y tendencias",
+        "Arte urbano",
+        "Entrevistas",
+        "Agenda cultural"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://efectobuenaonda.com/#web",
+      "url": "https://efectobuenaonda.com/",
+      "name": "Efecto Buena Onda",
+      "inLanguage": "es-ES",
+      "publisher": { "@id": "https://efectobuenaonda.com/#org" },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://efectobuenaonda.com/buscar/{search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+  ]
+}
+</script>
+
+<!-- Tema antes de pintar (evita parpadeo) -->
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem('ebo-theme');
+      if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
+  })();
+</script>
+
+<link rel="preconnect" href="https://images.unsplash.com">
+<!-- Fuentes alojadas en /fonts/ (OFL). Sin peticiones a Google: más rápido y sin enviar la IP a terceros. -->
+<link rel="preload" href="fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face { font-family: 'Fraunces'; font-style: italic; font-weight: 400 600; font-display: swap; src: url('fonts/fraunces-italic-var.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Fraunces'; font-style: normal; font-weight: 400 800; font-display: swap; src: url('fonts/fraunces-var.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Space Mono'; font-style: normal; font-weight: 400; font-display: swap; src: url('fonts/space-mono-400.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Space Mono'; font-style: normal; font-weight: 700; font-display: swap; src: url('fonts/space-mono-700.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Syne'; font-style: normal; font-weight: 600 800; font-display: swap; src: url('fonts/syne-var.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+</style>
+
+<style>
+/* =========================================================
+   1. TOKENS
+   ========================================================= */
+:root {
+  --orange: #F27921;
+  --petrol: #1D3C4E;
+  --paper: #FAF8F5;
+  --acid: #D9F99D;
+
+  --bg: var(--paper);
+  --card: #FFFFFF;
+  --text: var(--petrol);
+  --muted: #4B6576;
+  --line: var(--petrol);          /* filetes y bordes brutales */
+  --shadow: var(--petrol);        /* sombra dura */
+  /* Contraste AA: texto sobre terracota en "Noche" (5,8:1; el petróleo daba 4,2:1) */
+  --on-orange: #11222C;
+  /* Terracota como texto sobre fondo claro (#F27921 solo da 2,8:1) */
+  --orange-text: #B8520E;
+  /* Terracota como texto sobre fondo petróleo (agenda, pie) */
+  --orange-on-petrol: #F79A55;
+  --ticker-bg: var(--petrol);
+  --ticker-fg: var(--paper);
+  --btn-bg: var(--petrol);
+  --btn-fg: var(--paper);
+
+  --f-serif: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --f-sans: 'Syne', 'Arial Black', system-ui, sans-serif;
+  --f-mono: 'Space Mono', ui-monospace, 'Courier New', monospace;
+
+  --b: 2px solid var(--line);
+  --sh: 6px 6px 0 var(--shadow);
+  --sh-sm: 4px 4px 0 var(--shadow);
+  --wrap: 1320px;
+  --ease: cubic-bezier(.2,.8,.2,1);
+}
+
+[data-theme="dark"] {
+  --bg: #11222C;
+  --card: #162D3A;
+  --text: var(--paper);
+  --muted: #A9BDC9;
+  --line: #FAF8F5;
+  --shadow: var(--orange);
+  --on-orange: #11222C;
+  /* En oscuro el terracota puro sobre tarjeta (#162D3A) da 4,5:1: se sube a #F79A55 (6,6:1) */
+  --orange-text: #F79A55;
+  --orange-on-petrol: var(--orange);
+  --ticker-bg: var(--orange);
+  --ticker-fg: #11222C;
+  --btn-bg: var(--paper);
+  --btn-fg: #11222C;
+}
+
+/* =========================================================
+   2. BASE
+   ========================================================= */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+/* Que los anclajes (#agenda, #newsletter…) no queden tapados por la navegación fija */
+[id] { scroll-margin-top: 90px; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--f-serif);
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  transition: background-color .35s var(--ease), color .35s var(--ease);
+}
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+button, input, select { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+
+.wrap { width: 100%; max-width: var(--wrap); margin: 0 auto; padding: 0 18px; }
+@media (min-width: 768px) { .wrap { padding: 0 32px; } }
+
+.mono { font-family: var(--f-mono); font-size: .78rem; letter-spacing: .04em; text-transform: uppercase; }
+.sans { font-family: var(--f-sans); font-weight: 800; text-transform: uppercase; letter-spacing: .02em; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.skip { position: absolute; left: -999px; top: 8px; z-index: 100; background: var(--orange); color: var(--on-orange); padding: 8px 14px; font-family: var(--f-mono); }
+.skip:focus { left: 8px; }
+
+/* Sticker ácido */
+.sticker {
+  display: inline-block;
+  background: var(--acid);
+  color: var(--petrol);
+  border: 2px solid var(--petrol);
+  font-family: var(--f-mono);
+  font-size: .68rem;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  padding: 2px 8px;
+  transform: rotate(-3deg);
+}
+
+/* =========================================================
+   3. BOTONES (efecto press)
+   ========================================================= */
+.btn {
+  --s: 4px;
+  display: inline-flex; align-items: center; justify-content: center; gap: .5em;
+  min-height: 48px;
+  padding: 12px 22px;
+  border: 2px solid var(--line);
+  background: var(--card);
+  color: var(--text);
+  font-family: var(--f-sans); font-weight: 800; font-size: .82rem;
+  letter-spacing: .08em; text-transform: uppercase; text-decoration: none;
+  box-shadow: var(--s) var(--s) 0 var(--shadow);
+  cursor: pointer;
+  transition: transform .12s var(--ease), box-shadow .12s var(--ease), background-color .2s;
+  -webkit-tap-highlight-color: transparent;
+}
+.btn:hover { transform: translate(-2px,-2px); box-shadow: calc(var(--s) + 2px) calc(var(--s) + 2px) 0 var(--shadow); }
+.btn:active, .btn.is-pressed { transform: translate(var(--s), var(--s)); box-shadow: 0 0 0 var(--shadow); }
+.btn--solid { background: var(--btn-bg); color: var(--btn-fg); }
+.btn--orange { background: var(--orange); color: var(--on-orange); }
+.btn--sm { min-height: 40px; padding: 8px 14px; font-size: .72rem; --s: 3px; }
+
+/* En el bloque naranja: siempre petróleo, en ambos temas */
+.on-orange .btn { border-color: var(--petrol); box-shadow: var(--s) var(--s) 0 var(--petrol); }
+.on-orange .btn:hover { box-shadow: calc(var(--s) + 2px) calc(var(--s) + 2px) 0 var(--petrol); }
+.on-orange .btn--solid { background: var(--petrol); color: var(--paper); }
+.on-orange .btn--ghost { background: transparent; color: var(--on-orange); }
+
+/* =========================================================
+   4. TICKER
+   ========================================================= */
+.ticker {
+  background: var(--ticker-bg);
+  color: var(--ticker-fg);
+  border-bottom: 2px solid var(--line);
+  overflow: hidden;
+  white-space: nowrap;
+  font-family: var(--f-mono); font-size: .76rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
+}
+.ticker__track { display: inline-flex; animation: ticker 38s linear infinite; padding: 10px 0; }
+.ticker:hover .ticker__track, .ticker.is-paused .ticker__track { animation-play-state: paused; }
+.ticker { position: relative; }
+/* WCAG 2.2.2: el movimiento debe poder pausarse también con teclado y táctil */
+.ticker__pause {
+  position: absolute; top: 0; right: 0; bottom: 0; z-index: 1;
+  width: 44px; border: 0; border-left: 2px solid var(--line);
+  background: var(--ticker-bg); color: var(--ticker-fg);
+  font-family: var(--f-mono); font-size: .7rem; font-weight: 700; cursor: pointer;
+}
+.ticker__pause:focus-visible { outline-offset: -4px; }
+.ticker__item { display: inline-flex; align-items: center; gap: .6em; padding: 0 1.6em; }
+.ticker__item::after { content: "✺"; color: var(--orange); margin-left: 1.6em; }
+[data-theme="dark"] .ticker__item::after { color: var(--paper); }
+@keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+/* =========================================================
+   5. CABECERA
+   ========================================================= */
+.masthead { border-bottom: var(--b); background: var(--bg); }
+.masthead__inner {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 14px;
+  padding-top: 16px; padding-bottom: 16px;
+}
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; min-width: 0; }
+.brand__emblem { width: 56px; height: 56px; flex: none; color: var(--text); transition: transform .5s var(--ease); }
+.brand:hover .brand__emblem { transform: rotate(-12deg); }
+.brand__emblem .logo { display: block; width: 100%; height: 100%; }
+h1.brand__name { margin: 0; }
+.brand__emblem .logo--dark { display: none; }
+[data-theme="dark"] .brand__emblem .logo--light { display: none; }
+[data-theme="dark"] .brand__emblem .logo--dark { display: block; }
+.brand__name { font-family: var(--f-serif); font-weight: 600; font-size: clamp(1.3rem, 4.6vw, 2.25rem); line-height: 1; letter-spacing: -.01em; white-space: nowrap; }
+.brand__tag { display: block; margin-top: 6px; font-family: var(--f-mono); font-size: .64rem; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
+
+.utils { display: flex; align-items: center; gap: 10px; }
+.utils__desktop { display: none; align-items: center; gap: 10px; }
+.edition { display: none; }
+
+.search { display: flex; border: var(--b); background: var(--card); height: 44px; }
+.search input { border: 0; background: transparent; padding: 0 12px; width: 230px; font-family: var(--f-mono); font-size: .8rem; outline: none; }
+.search input::placeholder { color: var(--muted); }
+.search button { border: 0; border-left: var(--b); background: transparent; width: 44px; cursor: pointer; display: grid; place-items: center; }
+.search button:hover { background: var(--acid); color: var(--petrol); }
+
+.link-util { font-family: var(--f-sans); font-weight: 700; font-size: .82rem; text-transform: uppercase; letter-spacing: .08em; text-decoration: none; padding: 8px 6px; border-bottom: 2px solid transparent; }
+.link-util:hover { border-bottom-color: var(--orange); }
+
+.theme-toggle {
+  display: inline-flex; align-items: center; gap: 8px;
+  height: 44px; padding: 0 12px;
+  border: var(--b); background: var(--card); cursor: pointer;
+  font-family: var(--f-mono); font-size: .72rem; font-weight: 700; letter-spacing: .08em;
+  box-shadow: 3px 3px 0 var(--shadow);
+  transition: transform .12s var(--ease), box-shadow .12s var(--ease);
+}
+.theme-toggle:active { transform: translate(3px,3px); box-shadow: none; }
+.theme-toggle__track { position: relative; width: 34px; height: 18px; border: 2px solid var(--line); border-radius: 18px; }
+.theme-toggle__dot { position: absolute; top: 2px; left: 2px; width: 10px; height: 10px; border-radius: 50%; background: var(--orange); transition: transform .3s var(--ease); }
+[data-theme="dark"] .theme-toggle__dot { transform: translateX(16px); }
+
+.menu-btn { display: inline-grid; place-items: center; width: 44px; height: 44px; border: var(--b); background: var(--card); cursor: pointer; }
+.menu-btn span, .menu-btn span::before, .menu-btn span::after { display: block; width: 20px; height: 2px; background: var(--text); position: relative; transition: transform .25s var(--ease), opacity .2s; }
+.menu-btn span::before, .menu-btn span::after { content: ""; position: absolute; left: 0; }
+.menu-btn span::before { top: -6px; } .menu-btn span::after { top: 6px; }
+.menu-btn[aria-expanded="true"] span { background: transparent; }
+.menu-btn[aria-expanded="true"] span::before { transform: translateY(6px) rotate(45deg); }
+.menu-btn[aria-expanded="true"] span::after { transform: translateY(-6px) rotate(-45deg); }
+
+/* Búsqueda móvil */
+.search--mobile { margin: 0 0 14px; }
+.search--mobile input { width: 100%; flex: 1; }
+
+/* Móvil estrecho: el botón de tema tapaba el nombre de la revista */
+@media (max-width: 599px) {
+  .masthead__inner { gap: 10px; }
+  .brand { gap: 10px; }
+  .brand__emblem { width: 48px; height: 48px; }
+  .brand__name { white-space: normal; font-size: 1.2rem; }
+  .brand__tag { display: none; }
+  .utils { gap: 8px; }
+  .theme-toggle { padding: 0 10px; }
+  #themeLabel { display: none; }
+}
+
+@media (min-width: 1024px) {
+  .masthead__inner { grid-template-columns: 1fr auto; padding-top: 20px; padding-bottom: 20px; }
+  .brand__emblem { width: 72px; height: 72px; }
+  .utils__desktop { display: flex; }
+  .menu-btn, .search--mobile { display: none; }
+  .edition { display: block; }
+}
+
+/* =========================================================
+   6. NAVEGACIÓN
+   ========================================================= */
+.mainnav { border-bottom: var(--b); background: var(--bg); position: sticky; top: 0; z-index: 40; }
+.mainnav__list { list-style: none; margin: 0; padding: 0; display: none; flex-direction: column; }
+.mainnav.is-open .mainnav__list { display: flex; }
+.mainnav__list a {
+  display: block; padding: 14px 0;
+  font-family: var(--f-sans); font-weight: 700; font-size: 1rem; letter-spacing: .02em;
+  text-decoration: none; border-bottom: 1px solid color-mix(in srgb, var(--line) 25%, transparent);
+  position: relative;
+}
+.mainnav__list a[aria-current="page"] { color: var(--orange-text); }
+.mainnav__bar { display: flex; align-items: center; justify-content: space-between; min-height: 0; }
+@media (min-width: 1024px) {
+  .mainnav__list { display: flex !important; flex-direction: row; overflow-x: auto; }
+  .mainnav__list li { border-right: var(--b); }
+  .mainnav__list li:first-child { border-left: var(--b); }
+  .mainnav__list a { padding: 16px 16px; border-bottom: 0; font-size: .88rem; white-space: nowrap; transition: background-color .2s; }
+  .mainnav__list a:hover { background: var(--acid); color: var(--petrol); }
+  .mainnav__list a[aria-current="page"] { background: var(--orange); color: var(--on-orange); }
+  .mainnav__edition { font-family: var(--f-mono); font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+}
+.mainnav__edition { display: none; }
+@media (min-width: 1024px) { .mainnav__edition { display: block; } }
+
+/* =========================================================
+   7. HERO SPLIT
+   ========================================================= */
+.hero-section { padding: 28px 0 40px; }
+@media (min-width: 1024px) { .hero-section { padding: 48px 0 64px; } }
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr;
+  border: var(--b);
+  box-shadow: var(--sh);
+  background: var(--card);
+}
+@media (min-width: 900px) { .hero { grid-template-columns: 3fr 2fr; } }
+
+.hero__media { position: relative; min-height: 340px; overflow: hidden; background: var(--petrol); border-bottom: var(--b); }
+@media (min-width: 900px) { .hero__media { min-height: 600px; border-bottom: 0; border-right: var(--b); } }
+.hero__media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: saturate(.85) contrast(1.06); transform: scale(1.02); transition: transform 1.2s var(--ease); }
+.hero:hover .hero__media img { transform: scale(1.06); }
+
+/* Grano analógico */
+.grain::after {
+  content: ""; position: absolute; inset: -50%; pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  opacity: .28; mix-blend-mode: multiply;
+  /* Grano estático: animarlo en bucle repintaba 6 imágenes sin parar (INP / batería) */
+}
+@keyframes grain { 0%{transform:translate(0,0)} 25%{transform:translate(-3%,2%)} 50%{transform:translate(2%,-3%)} 75%{transform:translate(-2%,-1%)} 100%{transform:translate(0,0)} }
+
+.float-label {
+  position: absolute; left: 16px; top: 16px; z-index: 2;
+  background: var(--paper); color: var(--petrol);
+  border: 2px solid var(--petrol);
+  padding: 6px 10px;
+  font-family: var(--f-mono); font-size: .7rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
+  box-shadow: 3px 3px 0 var(--petrol);
+}
+.photo-credit { position: absolute; right: 12px; bottom: 10px; z-index: 2; font-family: var(--f-mono); font-size: .62rem; color: var(--paper); opacity: .85; letter-spacing: .06em; text-shadow: 0 1px 2px rgba(0,0,0,.6); }
+/* En móvil el sticker "Nuevo nº" tapaba el crédito de la foto */
+@media (max-width: 899px) { .hero .photo-credit { right: auto; left: 12px; } }
+
+.hero__copy {
+  background: var(--orange); color: var(--on-orange);
+  padding: 28px 22px 32px;
+  display: flex; flex-direction: column; justify-content: center; gap: 20px;
+  position: relative;
+}
+@media (min-width: 900px) { .hero__copy { padding: 48px 44px; } }
+.hero__kicker { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.hero__title {
+  font-family: var(--f-serif); font-weight: 600;
+  font-size: clamp(2.3rem, 7vw, 4.1rem);
+  line-height: .98; letter-spacing: -.025em; margin: 0;
+  font-variation-settings: "opsz" 144;
+}
+.hero__title em { font-style: italic; font-weight: 400; }
+.hero__deck { font-size: clamp(1.02rem, 2.4vw, 1.18rem); margin: 0; max-width: 34ch; }
+.hero__meta { display: flex; flex-wrap: wrap; gap: 6px 16px; font-family: var(--f-mono); font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; border-top: 2px solid currentColor; padding-top: 14px; }
+.hero__ctas { display: flex; flex-wrap: wrap; gap: 14px; }
+.hero__sticker { position: absolute; top: -14px; right: 18px; }
+
+/* =========================================================
+   8. PREGUNTAS
+   ========================================================= */
+.section-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 10px 20px; margin-bottom: 20px; border-bottom: var(--b); padding-bottom: 12px; }
+.section-head h2 { margin: 0; font-family: var(--f-sans); font-weight: 800; text-transform: uppercase; font-size: clamp(1.4rem, 3.4vw, 2rem); letter-spacing: -.01em; line-height: 1; }
+.section-head p { margin: 0; color: var(--muted); }
+
+/* 6 tarjetas de pregunta: 2 columnas en móvil, 3 en tablet y escritorio */
+.questions { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+@media (min-width: 640px) { .questions { grid-template-columns: repeat(3, 1fr); gap: 18px; } }
+
+.q-card {
+  display: flex; flex-direction: column; justify-content: space-between; gap: 22px;
+  min-height: 150px; padding: 16px;
+  text-align: left;
+  border: var(--b); background: var(--card);
+  cursor: pointer;
+  transition: transform .2s var(--ease), box-shadow .2s var(--ease), background-color .2s;
+  -webkit-tap-highlight-color: transparent;
+}
+.q-card:hover { transform: translate(-4px,-4px); box-shadow: var(--sh); background: var(--acid); color: var(--petrol); }
+.q-card:active { transform: translate(0,0); box-shadow: none; }
+.q-card[aria-pressed="true"] { background: var(--orange); color: var(--on-orange); box-shadow: var(--sh-sm); transform: translate(-2px,-2px); }
+.q-card__top { display: flex; justify-content: space-between; align-items: center; }
+.q-card__q { font-family: var(--f-serif); font-size: clamp(1.25rem, 2.4vw, 1.6rem); line-height: 1.05; font-weight: 600; letter-spacing: -.01em; }
+.q-card__label { font-family: var(--f-sans); font-weight: 800; font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; }
+.q-card__arrow { width: 28px; height: 28px; border: 2px solid currentColor; display: grid; place-items: center; transition: transform .25s var(--ease); }
+.q-card:hover .q-card__arrow { transform: rotate(-45deg); }
+
+.filter-status { margin-top: 18px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; min-height: 40px; }
+.filter-status[hidden] { display: none; }
+
+/* =========================================================
+   8b. CIUDADES (alcance internacional de la revista)
+   ========================================================= */
+.cities-section { padding: 0 0 44px; }
+.cities { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; }
+@media (min-width: 900px) { .cities { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); } }
+.city-chip {
+  display: flex; flex-direction: column; align-items: stretch; gap: 4px;
+  min-height: 64px; padding: 12px 14px;
+  border: var(--b); background: var(--card); color: var(--text);
+  cursor: pointer; text-align: left;
+  box-shadow: var(--sh-sm);
+  transition: transform .18s var(--ease), box-shadow .18s var(--ease), background-color .2s;
+  -webkit-tap-highlight-color: transparent;
+}
+.city-chip:hover { transform: translate(-3px,-3px); box-shadow: var(--sh); background: var(--acid); color: var(--petrol); }
+.city-chip:active { transform: translate(3px,3px); box-shadow: none; }
+.city-chip[aria-pressed="true"] { background: var(--orange); color: var(--on-orange); transform: translate(-2px,-2px); box-shadow: var(--sh-sm); }
+/* Sin mayúsculas: en Syne 800 "BARCELONA" no cabe en la ficha y se corta */
+.city-chip b { font-family: var(--f-sans); font-weight: 800; font-size: .95rem; line-height: 1.12; letter-spacing: .01em; color: var(--text); min-width: 0; overflow-wrap: break-word; }
+.city-chip span { font-family: var(--f-mono); font-size: .66rem; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); min-width: 0; overflow-wrap: break-word; }
+.city-chip:hover b, .city-chip:hover span { color: var(--petrol); }
+.city-chip[aria-pressed="true"] b, .city-chip[aria-pressed="true"] span { color: var(--on-orange); }
+
+/* Etiqueta de ciudad dentro de las tarjetas de artículo */
+.city-tag {
+  font-family: var(--f-mono); font-size: .64rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+  border: 1.5px solid var(--line); padding: 1px 6px; white-space: nowrap;
+}
+
+/* =========================================================
+   9. BENTO
+   ========================================================= */
+.bento-section { padding: 52px 0 72px; }
+.bento { display: grid; grid-template-columns: 1fr; gap: 18px; }
+@media (min-width: 700px) { .bento { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1100px) {
+  .bento { grid-template-columns: repeat(3, 1fr); gap: 22px; grid-auto-flow: dense; }
+  .span-2 { grid-column: span 2; }
+  .row-2 { grid-row: span 2; }
+}
+@media (min-width: 700px) and (max-width: 1099px) {
+  .span-2 { grid-column: span 2; }
+  .agenda, .newsletter { grid-column: span 2; }
+}
+
+.card { border: var(--b); background: var(--card); display: flex; flex-direction: column; transition: opacity .35s var(--ease), filter .35s var(--ease), transform .25s var(--ease), box-shadow .25s var(--ease); }
+.article:hover { transform: translate(-3px,-3px); box-shadow: var(--sh); }
+.article.is-dimmed { opacity: .22; filter: grayscale(1); }
+.article.is-match { box-shadow: var(--sh); }
+
+.article__media { position: relative; aspect-ratio: 4 / 3; overflow: hidden; border-bottom: var(--b); background: var(--petrol); }
+.span-2 .article__media { aspect-ratio: 16 / 9; }
+.article__media img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s var(--ease); }
+.article:hover .article__media img { transform: scale(1.05); }
+.article__media .float-label { left: 12px; top: 12px; font-size: .64rem; padding: 4px 8px; }
+.article__body { padding: 18px 18px 20px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+.article__meta { display: flex; flex-wrap: wrap; gap: 6px 14px; color: var(--muted); }
+.article__cat { color: var(--orange-text); font-weight: 700; }
+.article__title { margin: 0; font-family: var(--f-serif); font-weight: 600; font-size: 1.45rem; line-height: 1.1; letter-spacing: -.01em; }
+.span-2 .article__title { font-size: clamp(1.6rem, 3vw, 2.3rem); }
+.article__title a { text-decoration: none; background-image: linear-gradient(var(--orange), var(--orange)); background-size: 0 2px; background-repeat: no-repeat; background-position: 0 100%; transition: background-size .35s var(--ease); }
+.article__title a:hover { background-size: 100% 2px; }
+.article__title a::after { content: ""; position: absolute; inset: 0; } /* tarjeta entera clicable */
+.article { position: relative; }
+.article__excerpt { margin: 0; color: var(--muted); font-size: 1rem; }
+.article__by { margin-top: auto; padding-top: 10px; border-top: 1px dashed color-mix(in srgb, var(--line) 45%, transparent); }
+
+/* Cita / pieza de texto */
+.quote-card { grid-column: 1 / -1; background: var(--petrol); color: var(--paper); padding: 26px 22px; justify-content: space-between; gap: 18px; }
+[data-theme="dark"] .quote-card { background: var(--orange); color: #11222C; }
+.quote-card blockquote { margin: 0; font-family: var(--f-serif); font-style: italic; font-size: clamp(1.4rem, 2.6vw, 1.85rem); line-height: 1.15; }
+.quote-card blockquote::before { content: "“"; display: block; font-size: 4rem; line-height: .6; color: var(--orange); font-style: normal; }
+[data-theme="dark"] .quote-card blockquote::before { color: #11222C; }
+
+/* Fallback de imagen si Unsplash no carga */
+.img-fallback { background: repeating-linear-gradient(-45deg, var(--petrol) 0 14px, #24495E 14px 28px) !important; }
+.img-fallback img { display: none; }
+
+/* =========================================================
+   10. AGENDA
+   ========================================================= */
+.agenda { padding: 0; position: relative; }
+.agenda.is-match { box-shadow: var(--sh); }
+.agenda.pulse { animation: pulse 1s var(--ease) 2; }
+@keyframes pulse { 50% { box-shadow: 10px 10px 0 var(--orange); } }
+.agenda__head { background: var(--petrol); color: var(--paper); padding: 18px 18px 16px; border-bottom: var(--b); position: relative; }
+[data-theme="dark"] .agenda__head { background: #0B1820; }
+.agenda__head h2 { margin: 6px 0 0; font-family: var(--f-sans); font-weight: 800; text-transform: uppercase; font-size: 1.5rem; line-height: 1; }
+.agenda__head .mono { color: var(--orange-on-petrol); }
+
+.seal {
+  position: absolute; right: 14px; top: -22px;
+  width: 92px; height: 92px; border-radius: 50%;
+  background: var(--acid); color: var(--petrol); border: 2px solid var(--petrol);
+  display: grid; place-items: center; text-align: center;
+  font-family: var(--f-mono); font-size: .58rem; font-weight: 700; letter-spacing: .06em; line-height: 1.25; text-transform: uppercase;
+  transform: rotate(12deg);
+  box-shadow: 3px 3px 0 var(--petrol);
+  animation: spin-in 1s var(--ease) both .4s;
+}
+.seal strong { display: block; font-family: var(--f-sans); font-size: .95rem; }
+@keyframes spin-in { from { transform: rotate(-60deg) scale(.4); opacity: 0; } to { transform: rotate(12deg) scale(1); opacity: 1; } }
+
+.agenda__filters { padding: 14px 18px; border-bottom: var(--b); display: grid; gap: 12px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip {
+  border: 2px solid var(--line); background: transparent; cursor: pointer;
+  padding: 6px 10px; min-height: 36px;
+  font-family: var(--f-mono); font-size: .72rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+  transition: background-color .15s, transform .1s;
+}
+.chip:hover { background: var(--acid); color: var(--petrol); }
+.chip:active { transform: translateY(2px); }
+.chip[aria-pressed="true"] { background: var(--orange); color: var(--on-orange); border-color: var(--line); }
+
+.select-wrap { display: flex; align-items: center; gap: 10px; }
+.select-wrap label { flex: none; }
+.select-wrap select { flex: 1; min-width: 0; min-height: 40px; border: 2px solid var(--line); background: var(--card); padding: 0 10px; font-family: var(--f-mono); font-size: .78rem; cursor: pointer; }
+.select-wrap select:disabled { opacity: .5; cursor: not-allowed; }
+
+.agenda__list { list-style: none; margin: 0; padding: 0; }
+/* Con muchos eventos la agenda se desborda y descuadra el bento: en escritorio
+   se acota con scroll propio (la lista es enfocable con el teclado). */
+@media (min-width: 900px) {
+  .agenda__list { max-height: 660px; overflow-y: auto; overscroll-behavior: contain; }
+  .agenda__list::-webkit-scrollbar { width: 9px; }
+  .agenda__list::-webkit-scrollbar-track { background: transparent; }
+  .agenda__list::-webkit-scrollbar-thumb { background: var(--line); border: 2px solid var(--card); }
+}
+.event { display: grid; grid-template-columns: 64px 1fr; gap: 14px; padding: 14px 18px; border-bottom: 1px dashed color-mix(in srgb, var(--line) 40%, transparent); animation: fade-in .3s var(--ease) both; }
+.event:last-child { border-bottom: 0; }
+.event__date { border: 2px solid var(--line); text-align: center; padding: 6px 2px; font-family: var(--f-mono); line-height: 1.1; align-self: start; }
+.event__date b { display: block; font-family: var(--f-sans); font-size: 1.5rem; font-weight: 800; }
+.event__date span { font-size: .64rem; letter-spacing: .08em; text-transform: uppercase; }
+.event__title { margin: 0 0 4px; font-family: var(--f-serif); font-weight: 600; font-size: 1.08rem; line-height: 1.2; }
+.event__info { font-family: var(--f-mono); font-size: .72rem; color: var(--muted); letter-spacing: .02em; }
+.event__where { font-family: var(--f-mono); font-size: .7rem; letter-spacing: .04em; text-transform: uppercase; margin-bottom: 6px; }
+.event__where b { color: var(--orange-text); font-weight: 700; }
+.event__tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.tag { font-family: var(--f-mono); font-size: .64rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 2px 6px; border: 1.5px solid var(--line); }
+.tag--ok { background: var(--acid); color: var(--petrol); border-color: var(--petrol); }
+.agenda__sample { margin: 0; padding: 10px 18px; border-bottom: var(--b); background: var(--acid); color: var(--petrol); font-family: var(--f-mono); font-size: .72rem; font-weight: 700; letter-spacing: .02em; }
+.agenda__more-wrap { padding: 14px 18px; text-align: center; }
+.agenda__empty { padding: 24px 18px; font-family: var(--f-mono); font-size: .8rem; color: var(--muted); }
+.agenda__foot { padding: 14px 18px; border-top: var(--b); margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+@keyframes fade-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+/* =========================================================
+   11. NEWSLETTER
+   ========================================================= */
+.newsletter { background: var(--acid); color: var(--petrol); padding: 24px 22px; gap: 16px; }
+[data-theme="dark"] .newsletter { border-color: var(--paper); }
+.newsletter h2 { margin: 0; font-family: var(--f-sans); font-weight: 800; text-transform: uppercase; font-size: clamp(1.5rem, 3vw, 2rem); line-height: .95; }
+.newsletter p { margin: 0; }
+.nl-form { display: grid; gap: 10px; }
+.nl-form > input { min-height: 50px; border: 2px solid var(--petrol); background: #fff; color: var(--petrol); padding: 0 14px; font-family: var(--f-mono); font-size: .85rem; }
+.nl-form .btn { border-color: var(--petrol); background: var(--petrol); color: var(--paper); box-shadow: 4px 4px 0 var(--orange); }
+.nl-form .btn:hover { box-shadow: 6px 6px 0 var(--orange); }
+.nl-form .btn:active { box-shadow: 0 0 0 var(--orange); }
+.nl-note { font-family: var(--f-mono); font-size: .72rem; line-height: 1.5; border-top: 2px solid var(--petrol); padding-top: 12px; }
+.nl-msg { font-family: var(--f-mono); font-size: .78rem; font-weight: 700; min-height: 1.2em; }
+.nl-msg.is-error { color: #A12A00; }
+
+/* Consentimiento RGPD */
+.consent { display: grid; grid-template-columns: 22px 1fr; gap: 10px; align-items: start; font-family: var(--f-mono); font-size: .72rem; line-height: 1.45; cursor: pointer; }
+.consent input { appearance: none; -webkit-appearance: none; width: 22px; height: 22px; margin: 0; border: 2px solid var(--petrol); background: #fff; display: grid; place-items: center; cursor: pointer; }
+.consent input:checked { background: var(--petrol); }
+.consent input:checked::after { content: "✓"; color: var(--acid); font-size: 14px; font-weight: 700; line-height: 1; }
+.consent input:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+.consent a { font-weight: 700; }
+.consent.is-error input { border-color: #A12A00; box-shadow: 0 0 0 2px #A12A00; }
+
+/* Ciudades de interés para el boletín */
+.nl-label { font-family: var(--f-mono); font-size: .68rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--petrol); }
+.nl-cities { display: flex; flex-wrap: wrap; gap: 6px; }
+.nl-city { position: relative; }
+.nl-city input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.nl-city span {
+  display: inline-block; border: 2px solid var(--petrol); padding: 5px 9px;
+  font-family: var(--f-mono); font-size: .68rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+}
+.nl-city:hover span { background: var(--paper); }
+.nl-city input:checked + span { background: var(--petrol); color: var(--acid); }
+.nl-city input:focus-visible + span { outline: 3px solid var(--orange); outline-offset: 2px; }
+
+/* =========================================================
+   11b. FAQ
+   ========================================================= */
+.faq-section { padding: 0 0 72px; }
+.faq-grid { display: grid; gap: 24px; }
+@media (min-width: 1000px) { .faq-grid { grid-template-columns: 1fr 2fr; gap: 40px; align-items: start; } }
+.faq-intro { border: var(--b); background: var(--orange); color: var(--on-orange); padding: 24px 22px; box-shadow: var(--sh); }
+.faq-intro h2 { margin: 0 0 12px; font-family: var(--f-serif); font-weight: 600; font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1; letter-spacing: -.02em; }
+.faq-intro p { margin: 0 0 16px; }
+.faq-intro a { font-family: var(--f-mono); font-weight: 700; font-size: .85rem; }
+.faq-list { border: var(--b); background: var(--card); }
+.faq-item { border-bottom: var(--b); }
+.faq-item:last-child { border-bottom: 0; }
+.faq-item summary {
+  list-style: none; cursor: pointer;
+  display: flex; justify-content: space-between; align-items: center; gap: 16px;
+  padding: 18px 20px;
+  font-family: var(--f-sans); font-weight: 700; font-size: 1.02rem; line-height: 1.25;
+  transition: background-color .2s;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary:hover { background: var(--acid); color: var(--petrol); }
+.faq-item summary::after { content: "+"; flex: none; width: 30px; height: 30px; border: 2px solid currentColor; display: grid; place-items: center; font-family: var(--f-mono); font-size: 1.1rem; transition: transform .25s var(--ease); }
+.faq-item[open] summary::after { transform: rotate(45deg); }
+.faq-item[open] summary { background: var(--orange); color: var(--on-orange); }
+.faq-item__a { padding: 4px 20px 20px; color: var(--muted); }
+.faq-item__a p { margin: 12px 0 0; }
+
+/* =========================================================
+   11c. CTA FIJO EN MÓVIL
+   ========================================================= */
+.mobile-cta {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+  display: grid; grid-template-columns: 1fr 1fr;
+  border-top: var(--b);
+  background: var(--bg);
+  padding-bottom: env(safe-area-inset-bottom);
+  transform: translateY(0); transition: transform .3s var(--ease);
+}
+.mobile-cta.is-hidden { transform: translateY(110%); }
+.mobile-cta a {
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 56px;
+  font-family: var(--f-sans); font-weight: 800; font-size: .82rem; letter-spacing: .08em; text-transform: uppercase; text-decoration: none;
+}
+.mobile-cta a:first-child { border-right: var(--b); }
+.mobile-cta a:last-child { background: var(--orange); color: var(--on-orange); }
+.mobile-cta a:active { filter: brightness(.92); }
+/* TODO: Activar tras crear sociedad — mientras el acceso «Boletín» esté oculto, «Agenda»
+   es el único botón de la barra móvil: ocupa todo el ancho y sin borde intermedio. */
+.mobile-cta a:only-child { grid-column: 1 / -1; border-right: 0; }
+body { padding-bottom: 60px; }
+@media (min-width: 1024px) { .mobile-cta { display: none; } body { padding-bottom: 0; } }
+
+/* =========================================================
+   12. PIE
+   ========================================================= */
+.footer { background: var(--petrol); color: var(--paper); border-top: var(--b); padding: 44px 0 28px; }
+[data-theme="dark"] .footer { background: #0B1820; }
+.footer__grid { display: grid; gap: 28px; }
+@media (min-width: 700px) { .footer__grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1100px) { .footer__grid { grid-template-columns: 2fr 1fr 1fr 1fr 1fr; } }
+.footer h2 { margin: 0 0 12px; font-family: var(--f-mono); font-size: .74rem; letter-spacing: .12em; text-transform: uppercase; color: var(--orange-on-petrol); }
+.footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.footer a { text-decoration: none; }
+.footer a:hover { color: var(--orange-on-petrol); }
+.footer__claim { font-family: var(--f-serif); font-size: 1.5rem; line-height: 1.15; margin: 14px 0 0; max-width: 24ch; }
+.footer__bottom { margin-top: 36px; padding-top: 16px; border-top: 2px solid rgba(250,248,245,.25); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; font-family: var(--f-mono); font-size: .7rem; letter-spacing: .06em; text-transform: uppercase; opacity: .8; }
+.footer .brand__emblem { color: var(--paper); }
+
+/* =========================================================
+   13. MOVIMIENTO REDUCIDO
+   ========================================================= */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
+  .ticker__track { animation: none; }
+}
+</style>
+</head>
+
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<!-- 1. TICKER -->
+<div class="ticker" role="region" aria-label="Temáticas de la revista">
+  <div class="ticker__track" id="ticker">
+    <span class="ticker__item">◐ Arte urbano y creatividad local, de un barrio a otro</span>
+    <span class="ticker__item">✂ Estilo y tendencias sin etiquetas ni fronteras</span>
+    <span class="ticker__item">♥ Entrevistas con quien mueve la escena</span>
+    <span class="ticker__item">♫ Música de sala pequeña y de festival</span>
+    <span class="ticker__item">⌖ Agenda verificada en cada ciudad</span>
+  </div>
+  <button class="ticker__pause" id="tickerPause" type="button" aria-pressed="false" aria-label="Pausar el texto en movimiento">❚❚</button>
+</div>
+
+<!-- 2. CABECERA -->
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="brand" href="/" aria-label="Efecto Buena Onda — inicio">
+      <span class="brand__emblem" aria-hidden="true">
+        <img class="logo logo--light" src="img/ebo-logo-petroleo.svg" alt="" width="72" height="72">
+        <img class="logo logo--dark" src="img/ebo-logo-blanco.svg" alt="" width="72" height="72">
+      </span>
+      <span>
+        <h1 class="brand__name">Efecto Buena Onda<span class="sr-only">, revista de cultura urbana con base en Barcelona y reportajes de ciudades de todo el mundo</span></h1>
+        <span class="brand__tag">Cultura urbana mundial</span>
+      </span>
+    </a>
+
+    <div class="utils">
+      <div class="utils__desktop">
+        <form class="search" role="search" data-search>
+          <label class="sr-only" for="q-desktop">Buscar en la revista</label>
+          <input id="q-desktop" type="search" placeholder="Buscar en la revista…" autocomplete="off">
+          <button type="submit" aria-label="Buscar">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+          </button>
+        </form>
+        <!-- TODO: Activar tras crear sociedad — enlace Tienda de la cabecera
+        <a class="link-util" href="#tienda">Tienda</a>
+        -->
+        <!-- TODO: Activar tras crear sociedad — botón Newsletter de la cabecera
+        <a class="btn btn--solid btn--sm" href="#newsletter">Newsletter</a>
+        -->
+      </div>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Cambiar tema claro / oscuro">
+        <span class="theme-toggle__track" aria-hidden="true"><span class="theme-toggle__dot"></span></span>
+        <span id="themeLabel">OSCURO</span>
+      </button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainnav" aria-label="Abrir menú"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- 3. NAVEGACIÓN -->
+<nav class="mainnav" id="mainnav" aria-label="Secciones">
+  <div class="wrap">
+    <div class="mainnav__bar">
+      <ul class="mainnav__list">
+        <li><a href="/" aria-current="page">Inicio</a></li>
+        <li><a href="#bento" data-nav-filter="musica">Música</a></li>
+        <li><a href="#bento" data-nav-filter="barrio">Cultura y barrio</a></li>
+        <li><a href="#bento" data-nav-filter="estilo">Estilo</a></li>
+        <li><a href="#bento" data-nav-filter="entrevistas">Entrevistas</a></li>
+        <li><a href="#bento" data-nav-filter="visual">Visual</a></li>
+        <li><a href="#agenda">Agenda</a></li>
+      </ul>
+      <span class="mainnav__edition" id="edition">Edición mundial</span>
+    </div>
+    <form class="search search--mobile" role="search" data-search>
+      <label class="sr-only" for="q-mobile">Buscar en la revista</label>
+      <input id="q-mobile" type="search" placeholder="Buscar en la revista…" autocomplete="off">
+      <button type="submit" aria-label="Buscar">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+      </button>
+    </form>
+  </div>
+</nav>
+
+<main id="contenido">
+
+  <!-- 4. HERO -->
+  <section class="hero-section" aria-labelledby="hero-title">
+    <div class="wrap">
+      <article class="hero">
+        <figure class="hero__media grain" style="margin:0">
+          <img
+            src="https://images.unsplash.com/photo-1665091982331-e66db14feae6?auto=format&fit=crop&w=1200&q=75"
+            srcset="https://images.unsplash.com/photo-1665091982331-e66db14feae6?auto=format&fit=crop&w=600&q=70 600w,
+                    https://images.unsplash.com/photo-1665091982331-e66db14feae6?auto=format&fit=crop&w=1000&q=75 1000w,
+                    https://images.unsplash.com/photo-1665091982331-e66db14feae6?auto=format&fit=crop&w=1600&q=75 1600w"
+            sizes="(min-width: 900px) 60vw, 100vw"
+            width="1600" height="1067"
+            alt="El tranvía 28 amarillo circula por una calle empedrada de Lisboa, con peatones en las aceras y fachadas antiguas"
+            fetchpriority="high">
+          <span class="float-label">Portada de la semana · Edición mundial</span>
+          <figcaption class="photo-credit">Foto: Unsplash</figcaption>
+        </figure>
+
+        <div class="hero__copy on-orange">
+          <span class="sticker hero__sticker">Nuevo nº</span>
+          <div class="hero__kicker">
+            <span class="mono" style="font-weight:700">Crónica · Cultura y barrio</span>
+          </div>
+          <h2 class="hero__title" id="hero-title">La ciudad vista <em>desde la calle.</em></h2>
+          <p class="hero__deck">Sin filtros, sin disfraces. Música, estilo, arte, barrio y entrevistas contados por quienes los viven, en las ciudades donde viajamos. Agenda de cada sitio, con la fuente de cada dato a la vista.</p>
+          <div class="hero__meta">
+            <span>Por Redacción EBO</span><span>12 min de lectura</span><span id="heroDate"></span>
+          </div>
+          <div class="hero__ctas">
+            <a class="btn btn--solid" href="#bento">Leer crónica <span aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost" href="#agenda">Ver agenda</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4b. CIUDADES -->
+  <section class="cities-section" aria-labelledby="cities-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="cities-title">Dónde estamos ahora</h2>
+        <p class="mono">Toca una ciudad para ver su agenda y sus planes por zona</p>
+      </div>
+      <div class="cities" id="citiesList" role="group" aria-label="Filtrar por ciudad"></div>
+    </div>
+  </section>
+
+  <!-- 5. PREGUNTAS -->
+  <section aria-labelledby="q-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="q-title">Entra por una pregunta</h2>
+        <p class="mono">Toca una tarjeta para filtrar la portada</p>
+      </div>
+
+      <div class="questions" role="group" aria-label="Filtrar por pregunta">
+        <button class="q-card" type="button" aria-pressed="false" data-filter="musica">
+          <span class="q-card__top"><span class="mono">01</span><span class="q-card__arrow" aria-hidden="true">↗</span></span>
+          <span class="q-card__q">¿Qué suena?</span>
+          <span class="q-card__label">Música</span>
+        </button>
+        <button class="q-card" type="button" aria-pressed="false" data-filter="barrio">
+          <span class="q-card__top"><span class="mono">02</span><span class="q-card__arrow" aria-hidden="true">↗</span></span>
+          <span class="q-card__q">¿Quién lo hace?</span>
+          <span class="q-card__label">Gente y barrio</span>
+        </button>
+        <button class="q-card" type="button" aria-pressed="false" data-filter="estilo">
+          <span class="q-card__top"><span class="mono">03</span><span class="q-card__arrow" aria-hidden="true">↗</span></span>
+          <span class="q-card__q">¿Qué se lleva?</span>
+          <span class="q-card__label">Estilo</span>
+        </button>
+        <button class="q-card" type="button" aria-pressed="false" data-filter="agenda">
+          <span class="q-card__top"><span class="mono">04</span><span class="q-card__arrow" aria-hidden="true">↗</span></span>
+          <span class="q-card__q">¿Qué pasa?</span>
+          <span class="q-card__label">Agenda</span>
+        </button>
+        <button class="q-card" type="button" aria-pressed="false" data-filter="visual">
+          <span class="q-card__top"><span class="mono">05</span><span class="q-card__arrow" aria-hidden="true">↗</span></span>
+          <span class="q-card__q">¿Qué se ve?</span>
+          <span class="q-card__label">Visual</span>
+        </button>
+        <button class="q-card" type="button" aria-pressed="false" data-filter="entrevistas">
+          <span class="q-card__top"><span class="mono">06</span><span class="q-card__arrow" aria-hidden="true">↗</span></span>
+          <span class="q-card__q">¿Quién lo cuenta?</span>
+          <span class="q-card__label">Entrevistas</span>
+        </button>
+      </div>
+
+      <div class="filter-status" id="filterStatus" hidden aria-live="polite">
+        <span class="mono" id="filterText"></span>
+        <button class="btn btn--sm" type="button" id="filterReset">Ver todo</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. BENTO -->
+  <section class="bento-section" id="bento" aria-labelledby="bento-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="bento-title">Esta semana en EBO</h2>
+        <!-- TODO: Activar tras crear sociedad — subtítulo original: Actualidad · Agenda · Boletín -->
+        <p class="mono" id="bentoDate">Actualidad · Agenda</p>
+      </div>
+
+      <div class="bento">
+
+        <!-- Destacado -->
+        <article class="card article span-2" data-cat="entrevistas" data-article-id="musica-frecuencia-norte">
+          <div class="article__media grain">
+            <img loading="lazy" width="1400" height="788" src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=1400&q=80" alt="Público con los brazos en alto ante un escenario iluminado en violeta durante un concierto">
+            <span class="float-label">Entrevista · Música</span>
+          </div>
+          <div class="article__body">
+            <div class="article__meta mono"><span class="article__cat">Entrevistas</span><span>1 min</span></div>
+            <h3 class="article__title"><a href="/articulo/musica-frecuencia-norte">De tocar en el metro a llenar foros: la historia de Frecuencia Norte</a></h3>
+            <p class="article__excerpt">Una banda que se hizo a pulso, parada por parada.</p>
+            <span class="article__by mono">Redacción EBO · 24 de junio de 2026</span>
+          </div>
+        </article>
+
+        <!-- AGENDA -->
+        <aside class="card agenda row-2" id="agenda" data-cat="agenda" aria-labelledby="agenda-title">
+          <div class="agenda__head">
+            <span class="mono">Semana en el mundo</span>
+            <h2 id="agenda-title">Agenda</h2>
+            <div class="seal" aria-label="Sello: verificado in situ"><span><strong>✓</strong>Verificado<br>in situ</span></div>
+          </div>
+          <div class="agenda__filters">
+            <div class="chips" role="group" aria-label="Filtrar por día" id="dayChips"></div>
+            <div class="select-wrap">
+              <label class="mono" for="ciudadSel">Ciudad</label>
+              <select id="ciudadSel">
+                <option value="todos">Todas las ciudades</option>
+              </select>
+            </div>
+            <div class="select-wrap">
+              <label class="mono" for="zonaSel">Barrio</label>
+              <select id="zonaSel">
+                <option value="todos">Todos los barrios</option>
+              </select>
+            </div>
+          </div>
+          <ul class="agenda__list" id="agendaList" aria-live="polite" tabindex="0" aria-label="Planes de la semana por ciudad"></ul>
+          <div class="agenda__foot">
+            <span class="mono" id="agendaCount"></span>
+            <!-- TODO: Activar cuando la agenda tenga eventos reales y exista la página /agenda
+            <a class="btn btn--sm" href="/agenda">Agenda completa</a>
+            -->
+          </div>
+        </aside>
+
+        <article class="card article" data-cat="estilo" data-article-id="moda-lujo-segunda-mano">
+          <div class="article__media grain">
+            <img loading="lazy" width="900" height="675" src="https://images.unsplash.com/photo-1542060748-10c28b62716f?auto=format&fit=crop&w=900&q=80" alt="Camisas y camisetas de colores colgadas en un perchero">
+            <span class="float-label">Estilo · Mezcla</span>
+          </div>
+          <div class="article__body">
+            <div class="article__meta mono"><span class="article__cat">Estilo</span><span>1 min</span></div>
+            <h3 class="article__title"><a href="/articulo/moda-lujo-segunda-mano">Lujo con pieza de segunda mano: la tensión que marca tendencia</a></h3>
+            <p class="article__excerpt">Chamarra cara con playera de mercado. La tensión high-low sigue marcando autenticidad.</p>
+            <span class="article__by mono">Andrea Paz</span>
+          </div>
+        </article>
+
+        <article class="card article" data-cat="barrio" data-article-id="cultura-comedor">
+          <div class="article__media grain">
+            <img loading="lazy" width="900" height="675" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80" alt="Mesa con platos servidos, copas y velas encendidas">
+            <span class="float-label">Gente · Comunidad</span>
+          </div>
+          <div class="article__body">
+            <div class="article__meta mono"><span class="article__cat">Cultura y barrio</span><span>1 min</span></div>
+            <h3 class="article__title"><a href="/articulo/cultura-comedor">El comedor comunitario que alimenta a 200 personas cada domingo</a></h3>
+            <p class="article__excerpt">Una red de vecinos que no necesitó pedir permiso para ayudar.</p>
+            <span class="article__by mono">Sofía Ramírez</span>
+          </div>
+        </article>
+
+        <!-- NEWSLETTER -->
+        <!-- TODO: Activar tras crear sociedad — sección completa del boletín (INICIO).
+             Va en dos tramos porque contiene el comentario RGPD (los comentarios no se
+             anidan). Para restaurarla, borra esta apertura, el cierre y la apertura que
+             rodean al comentario RGPD, y el cierre de la línea «TODO … (FIN)».
+        <section class="card newsletter" id="newsletter" aria-labelledby="nl-title">
+          <span class="sticker" style="align-self:flex-start">Cada viernes</span>
+          <h2 id="nl-title">El boletín de la buena onda</h2>
+          <p>Lo mejor de la semana y la agenda de las ciudades que cubrimos, en un solo correo. Gratis.</p>
+          <form class="nl-form" id="nlForm" action="/api/newsletter" method="post" novalidate>
+            <label class="sr-only" for="nlEmail">Tu correo electrónico</label>
+            <input id="nlEmail" name="email" type="email" placeholder="tu@correo.com" autocomplete="email" required>
+            <fieldset style="border:0;margin:0;padding:0;display:grid;gap:8px">
+              <legend class="nl-label">¿Qué ciudades te interesan? (opcional)</legend>
+              <div class="nl-cities" id="nlCities"></div>
+            </fieldset>
+        -->
+            <!-- RGPD: consentimiento explícito, casilla NO marcada por defecto -->
+        <!--
+            <label class="consent" id="nlConsentWrap">
+              <input id="nlConsent" name="consent" type="checkbox" required>
+              <span>Acepto recibir el boletín y la <a href="/privacidad" target="_blank" rel="noopener">política de privacidad</a>. Responsable: Efecto Buena Onda. Finalidad: enviarte el boletín. Puedes darte de baja cuando quieras.</span>
+            </label>
+            <button class="btn" type="submit" id="nlBtn">Suscribirme</button>
+            <p class="nl-msg" id="nlMsg" role="status"></p>
+          </form>
+          <p class="nl-note">Si nos escribes, respondemos en un máximo de 48 horas laborables. Puedes darte de baja con un clic.</p>
+        </section>
+        TODO: Activar tras crear sociedad — sección completa del boletín (FIN) -->
+
+        <article class="card article" data-cat="visual" data-article-id="cultura-fotografo">
+          <div class="article__media grain">
+            <img loading="lazy" width="900" height="675" src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=900&q=80" alt="Confeti cayendo sobre el público de un concierto, iluminado en azul">
+            <span class="float-label">Visual · Fotografía</span>
+          </div>
+          <div class="article__body">
+            <div class="article__meta mono"><span class="article__cat">Visual</span><span>1 min</span></div>
+            <h3 class="article__title"><a href="/articulo/cultura-fotografo">El fotógrafo que documenta la noche antes de que cambie para siempre</a></h3>
+            <p class="article__excerpt">Un archivo visual de lo que la ciudad está perdiendo.</p>
+            <span class="article__by mono">Sofía Ramírez</span>
+          </div>
+        </article>
+
+        <article class="card article" data-cat="musica" data-article-id="musica-vinilo">
+          <div class="article__media grain">
+            <img loading="lazy" width="900" height="675" src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?auto=format&fit=crop&w=900&q=80" alt="Escenario vacío de una sala pequeña, con batería, micrófono y luz cálida">
+            <span class="float-label">Música · Disquerías</span>
+          </div>
+          <div class="article__body">
+            <div class="article__meta mono"><span class="article__cat">Música</span><span>1 min</span></div>
+            <h3 class="article__title"><a href="/articulo/musica-vinilo">Por qué el vinilo nunca se fue de la calle</a></h3>
+            <p class="article__excerpt">Las disquerías de barrio que siguen resistiendo.</p>
+            <span class="article__by mono">Redacción EBO</span>
+          </div>
+        </article>
+
+        <article class="card article" data-cat="musica" data-article-id="musica-sample">
+          <div class="article__media grain">
+            <img loading="lazy" width="900" height="675" src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=900&q=80" alt="Luces de colores y confeti sobre el público de un concierto">
+            <span class="float-label">Música · Producción</span>
+          </div>
+          <div class="article__body">
+            <div class="article__meta mono"><span class="article__cat">Música</span><span>1 min</span></div>
+            <h3 class="article__title"><a href="/articulo/musica-sample">El sample oculto detrás del hit del verano</a></h3>
+            <p class="article__excerpt">Lo encontramos y te decimos de dónde salió.</p>
+            <span class="article__by mono">Carlos Méndez</span>
+          </div>
+        </article>
+
+        <article class="card article" data-cat="musica" data-article-id="musica-reggaeton">
+          <div class="article__media grain">
+            <img loading="lazy" width="900" height="675" src="https://images.unsplash.com/photo-1571330735066-03aaa9429d89?auto=format&fit=crop&w=900&q=80" alt="Casete blanco con la cinta suelta sobre un fondo naranja">
+            <span class="float-label">Música</span>
+          </div>
+          <div class="article__body">
+            <div class="article__meta mono"><span class="article__cat">Música</span><span>1 min</span></div>
+            <h3 class="article__title"><a href="/articulo/musica-reggaeton">Así suena el nuevo reggaetón que está conquistando las azoteas</a></h3>
+            <p class="article__excerpt">Productores under explican el secreto detrás del ritmo que no para de sonar.</p>
+            <span class="article__by mono">Carlos Méndez</span>
+          </div>
+        </article>
+
+        <!-- TODO: Activar tras crear sociedad — esta tarjeta ocupa dos columnas para tapar el hueco que deja el boletín oculto. Al restaurar el boletín, quitar «span-2» y volver a w=900 / 900x675 en la imagen. -->
+        <article class="card article span-2" data-cat="visual" data-article-id="cultura-artista-anonimo">
+          <div class="article__media grain">
+            <img loading="lazy" width="1400" height="788" src="https://images.unsplash.com/photo-1561214115-f2f134cc4912?auto=format&fit=crop&w=1400&q=80" alt="Pintura fluida en negro, blanco y amarillo, en primer plano">
+            <span class="float-label">Arte urbano</span>
+          </div>
+          <div class="article__body">
+            <div class="article__meta mono"><span class="article__cat">Visual</span><span>1 min</span></div>
+            <h3 class="article__title"><a href="/articulo/cultura-artista-anonimo">El artista anónimo que pintó 40 muros en una sola ciudad</a></h3>
+            <p class="article__excerpt">Nadie sabe quién es, pero todos conocen su firma.</p>
+            <span class="article__by mono">Sofía Ramírez</span>
+          </div>
+        </article>
+
+        <article class="card article quote-card" data-cat="barrio" data-city="barcelona">
+          <blockquote>Una ciudad no es un decorado. Es la gente que se queda cuando se apagan las luces.</blockquote>
+          <span class="mono">Manifiesto EBO · Por qué hacemos esta revista</span>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. FAQ -->
+  <section class="faq-section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap faq-grid">
+      <div class="faq-intro on-orange">
+        <span class="mono" style="font-weight:700">Preguntas frecuentes</span>
+        <h2 id="faq-title">Lo que nos preguntáis siempre.</h2>
+        <p>¿No está tu duda? Escríbenos y respondemos en un máximo de 48 horas laborables.</p>
+        <a href="mailto:hola@efectobuenaonda.com">hola@efectobuenaonda.com →</a>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>¿Qué es Efecto Buena Onda?</summary>
+          <div class="faq-item__a"><p>Una revista digital independiente de cultura urbana. Tenemos la redacción en Barcelona, pero publicamos sobre ciudades de todo el mundo: música, estilo, arte, barrio, entrevistas y agenda, contados por la gente que los vive.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>¿En qué ciudades publicáis?</summary>
+          <div class="faq-item__a"><p>Ahora mismo cubrimos nueve: Barcelona, Ciudad de México, Buenos Aires, Lisboa, Berlín, Londres, Medellín, Tokio y Lagos. La lista crece con cada viaje. Si vives en otra ciudad, escríbenos y te avisamos cuando publiquemos de ese sitio.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>¿Qué significa «Verificado in situ» en la agenda?</summary>
+          <div class="faq-item__a"><p>Que hemos confirmado el plan con la organización o con el espacio antes de publicarlo, sea cual sea la ciudad. Solo lo llevan los planes reales: los que aún no están confirmados no llevan ese sello, y la agenda avisa de qué se trata en cada momento. Si algo cambia, actualizamos la ficha.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>¿Puedo proponer un evento, un artista o una historia?</summary>
+          <div class="faq-item__a"><p>Sí. Escríbenos a hola@efectobuenaonda.com con la fecha, el lugar, la ciudad y un enlace. Leemos todas las propuestas, aunque no podemos publicarlas todas.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>¿Me entrevistáis si estoy de viaje?</summary>
+          <div class="faq-item__a"><p>Buscamos voces, no solo nombres conocidos. Si tienes una escena, un oficio o un proyecto en cualquier ciudad, escríbenos a hola@efectobuenaonda.com contando quién eres y dónde estás.</p></div>
+        </details>
+        <!-- TODO: Activar tras crear sociedad — pregunta frecuente sobre el boletín
+        <details class="faq-item">
+          <summary>¿Cada cuánto llega el boletín y cuánto cuesta?</summary>
+          <div class="faq-item__a"><p>Es gratis y llega una vez por semana. Puedes marcar las ciudades que te interesan para recibir solo esa agenda. Puedes darte de baja con un clic desde cualquier correo.</p></div>
+        </details>
+        -->
+        <!-- TODO: Activar tras crear sociedad — pregunta frecuente sobre colaboraciones con marcas
+        <details class="faq-item">
+          <summary>¿Hacéis colaboraciones con marcas?</summary>
+          <div class="faq-item__a"><p>Sí, siempre que encajen con la comunidad. El contenido patrocinado se marca como tal. Pídenos el media kit en hola@efectobuenaonda.com.</p></div>
+        </details>
+        -->
+        <details class="faq-item">
+          <summary>¿Cuánto tardáis en responder?</summary>
+          <div class="faq-item__a"><p>Un máximo de 48 horas laborables, por correo o por mensaje directo en redes.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- CTA fijo en móvil -->
+<nav class="mobile-cta" id="mobileCta" aria-label="Accesos rápidos">
+  <a href="#agenda">⌖ Agenda</a>
+  <!-- TODO: Activar tras crear sociedad — acceso directo al boletín en móvil
+  <a href="#newsletter">✉ Boletín</a>
+  -->
+</nav>
+
+<!-- PIE -->
+<footer class="footer" id="tienda">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <a class="brand" href="/" aria-label="Efecto Buena Onda — inicio">
+          <span class="brand__emblem" aria-hidden="true"><img class="logo" src="img/ebo-logo-blanco.svg" alt="" width="72" height="72" loading="lazy"></span>
+          <span><span class="brand__name">Efecto Buena Onda</span><span class="brand__tag" style="color:inherit;opacity:.7">Ritmo · Cultura · Comunidad</span></span>
+        </a>
+        <p class="footer__claim">Revista independiente de cultura urbana. Redacción en Barcelona, reportajes en el mundo entero.</p>
+      </div>
+      <div>
+        <h2>Secciones</h2>
+        <ul><li><a href="#bento">Música</a></li><li><a href="#bento">Cultura y barrio</a></li><li><a href="#bento">Estilo</a></li><li><a href="#bento">Entrevistas</a></li><li><a href="#bento">Visual</a></li><li><a href="#agenda">Agenda</a></li></ul>
+      </div>
+      <div>
+        <h2>Ciudades</h2>
+        <ul id="footerCities"></ul>
+      </div>
+      <div>
+        <h2>EBO</h2>
+        <ul><li><a href="#faq">Quiénes somos</a></li><!-- TODO: Activar tras crear sociedad — Tienda y Boletín en el pie
+        <li><a href="#tienda">Tienda</a></li><li><a href="#newsletter">Boletín</a></li>
+        --><li><a href="#faq">Preguntas frecuentes</a></li><li><a href="mailto:hola@efectobuenaonda.com">Contacto · respondemos en 48 h</a></li></ul>
+      </div>
+      <div>
+        <h2>Síguenos</h2>
+        <!-- TODO: sustituir por las URLs reales de los perfiles. No se inventan handles. -->
+        <ul><li><a href="https://www.instagram.com/efectobuenaonda/" target="_blank" rel="me noopener">Instagram</a></li><li><a href="https://www.tiktok.com/@efectobuenaonda" target="_blank" rel="me noopener">TikTok</a></li><li><a href="https://open.spotify.com/user/efectobuenaonda" target="_blank" rel="me noopener">Spotify</a></li><li><a href="https://www.youtube.com/@efectobuenaonda" target="_blank" rel="me noopener">YouTube</a></li></ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span id="year"></span> Efecto Buena Onda · Barcelona</span>
+      <span><a href="/aviso-legal">Aviso legal</a> · <a href="/privacidad">Privacidad</a> · <a href="/cookies">Cookies</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+  var $ = function (s, c) { return (c || document).querySelector(s); };
+  var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  /* Scroll suave, con guarda por si el navegador no lo soporta */
+  function scrollTo(el) {
+    if (el && typeof el.scrollIntoView === 'function') el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  /* ---------- Fechas de edición ---------- */
+  var now = new Date();
+  var fmtLong = new Intl.DateTimeFormat('es-ES', { day: 'numeric', month: 'long', year: 'numeric' });
+  $('#edition').textContent = 'Edición mundial · ' + fmtLong.format(now);
+  $('#heroDate').textContent = new Intl.DateTimeFormat('es-ES', { day: '2-digit', month: 'short' }).format(now);
+  $('#year').textContent = now.getFullYear();
+
+  /* ---------- Ciudades que cubrimos ----------
+     Única fuente de verdad del alcance geográfico de la revista.
+     La usan la tira de ciudades, el pie, el boletín, la agenda y los filtros.
+     Al añadir una ciudad: añádela aquí, a EVENTS y a las tarjetas con data-city. */
+  var CITIES = [
+    { id: 'barcelona',     name: 'Barcelona',       country: 'España' },
+    { id: 'ciudad-mexico', name: 'Ciudad de México', country: 'México' },
+    { id: 'buenos-aires',  name: 'Buenos Aires',    country: 'Argentina' },
+    { id: 'lisboa',        name: 'Lisboa',          country: 'Portugal' },
+    { id: 'berlin',        name: 'Berlín',          country: 'Alemania' },
+    { id: 'londres',       name: 'Londres',         country: 'Reino Unido' },
+    { id: 'medellin',      name: 'Medellín',        country: 'Colombia' },
+    { id: 'tokio',         name: 'Tokio',           country: 'Japón' },
+    { id: 'lagos',         name: 'Lagos',           country: 'Nigeria' }
+  ];
+  var CITY_BY_ID = {};
+  CITIES.forEach(function (c) { CITY_BY_ID[c.id] = c; });
+  function cityName(id) { return CITY_BY_ID[id] ? CITY_BY_ID[id].name : id; }
+  function cityCountry(id) { return CITY_BY_ID[id] ? CITY_BY_ID[id].country : ''; }
+
+  /* Estado de los filtros de portada: categoría, ciudad y texto de búsqueda.
+     agendaState: filtros propios de la agenda (día y barrio). */
+  var state = { cat: null, city: 'todos', q: null, qLabel: '' };
+  var agendaState = { day: 'todos', zone: 'todos' };
+
+  /* ---------- Ciudades: tira principal, pie y casillas del boletín ---------- */
+  var citiesEl = $('#citiesList');
+  CITIES.forEach(function (c) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'city-chip';
+    b.dataset.city = c.id;
+    b.setAttribute('aria-pressed', 'false');
+    b.innerHTML = '<b>' + esc(c.name) + '</b><span>' + esc(c.country) + '</span>';
+    citiesEl.appendChild(b);
+  });
+
+  var footerCitiesEl = $('#footerCities');
+  CITIES.forEach(function (c) {
+    var li = document.createElement('li');
+    var a = document.createElement('a');
+    a.href = '#agenda';
+    a.dataset.cityLink = c.id;
+    a.textContent = c.name;
+    li.appendChild(a);
+    footerCitiesEl.appendChild(li);
+  });
+
+  var nlCitiesEl = $('#nlCities');
+  // TODO: Activar tras crear sociedad — con el boletín oculto #nlCities no existe:
+  // la comprobación evita que el error detenga el resto del script.
+  if (nlCitiesEl) CITIES.forEach(function (c) {
+    var l = document.createElement('label');
+    l.className = 'nl-city';
+    l.innerHTML = '<input type="checkbox" name="cities" value="' + esc(c.id) + '"><span>' + esc(c.name) + '</span>';
+    nlCitiesEl.appendChild(l);
+  });
+
+  /* ---------- Ticker infinito (duplicado para bucle sin saltos) ---------- */
+  var track = $('#ticker');
+  track.innerHTML += track.innerHTML;
+  $$('.ticker__item', track).slice(track.children.length / 2).forEach(function (el) { el.setAttribute('aria-hidden', 'true'); });
+  $('#tickerPause').addEventListener('click', function () {
+    var paused = this.getAttribute('aria-pressed') !== 'true';
+    this.setAttribute('aria-pressed', String(paused));
+    this.setAttribute('aria-label', paused ? 'Reanudar el texto en movimiento' : 'Pausar el texto en movimiento');
+    this.textContent = paused ? '▶' : '❚❚';
+    $('.ticker').classList.toggle('is-paused', paused);
+  });
+
+  /* ---------- Tema claro / oscuro ---------- */
+  var root = document.documentElement;
+  var label = $('#themeLabel');
+  function paintToggle() {
+    var dark = root.getAttribute('data-theme') === 'dark';
+    label.textContent = dark ? 'CLARO' : 'OSCURO';
+    $('#themeToggle').setAttribute('aria-pressed', String(dark));
+    var meta = $('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', dark ? '#11222C' : '#1D3C4E');
+  }
+  $('#themeToggle').addEventListener('click', function () {
+    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('ebo-theme', next); } catch (e) {}
+    paintToggle();
+  });
+  paintToggle();
+
+  /* ---------- Menú móvil ---------- */
+  var menuBtn = $('#menuBtn'), nav = $('#mainnav');
+  menuBtn.addEventListener('click', function () {
+    var open = nav.classList.toggle('is-open');
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+  });
+  $$('.mainnav__list a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      nav.classList.remove('is-open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  /* ---------- Fallback de imágenes ----------
+     Chrome devuelve naturalWidth=0 en algunos SVG que SÍ se dibujan: si nos
+     fiáramos de ese valor, el logo entraría en modoFallback y salía rayado.
+     Para los SVG solo nos fiamos del evento 'error'. */
+  $$('img').forEach(function (img) {
+    var src = img.getAttribute('src') || '';
+    var isSvg = /\.svg(\?|#|$)/i.test(src);
+    function fail() { if (img.parentElement) img.parentElement.classList.add('img-fallback'); }
+    if (!isSvg && img.complete && img.naturalWidth === 0) fail();
+    img.addEventListener('error', fail);
+  });
+
+  /* ---------- Filtro por preguntas / ciudades / navegación / búsqueda ---------- */
+  var articles = $$('.article');
+  var qCards = $$('.q-card');
+  var cityChips = $$('.city-chip');
+  var status = $('#filterStatus'), statusText = $('#filterText');
+  var agendaEl = $('#agenda');
+  var names = { musica: 'Música', barrio: 'Cultura y barrio', estilo: 'Estilo', agenda: 'Agenda', visual: 'Visual', entrevistas: 'Entrevistas' };
+
+  /* Una tarjeta pasa el filtro si cumple TODOS los filtros activos
+     (categoría + ciudad + búsqueda). Sin filtros, todas pasan.
+
+     Las tarjetas sin `data-city` son PIEZAS GENERALES: no son de una ciudad
+     en concreto, así que siguen visibles al filtrar por ciudad. Las que sí
+     declaran `data-city` (por ejemplo la cita-manifiesto de Barcelona) solo
+     aparecen cuando el filtro es esa ciudad. */
+  function articleMatches(a) {
+    if (state.cat && a.dataset.cat !== state.cat) return false;
+    if (state.city !== 'todos' && a.dataset.city && a.dataset.city !== state.city) return false;
+    if (state.q && a.textContent.toLowerCase().indexOf(state.q) === -1) return false;
+    return true;
+  }
+
+  /* Marca en la navegación la sección que se está viendo.
+     Solo puede haber UN enlace marcado: "Inicio" es el que queda cuando no
+     hay ninguna categoría activa. "Agenda" no lleva `data-nav-filter`, así
+     que nunca debe marcarse como página actual. */
+  function markNav(cat) {
+    $$('.mainnav__list a').forEach(function (a) {
+      var isFilter = !!a.dataset.navFilter;
+      if (cat && isFilter) {
+        if (a.dataset.navFilter === cat) a.setAttribute('aria-current', 'page');
+        else a.removeAttribute('aria-current');
+        return;
+      }
+      if (isFilter) { a.removeAttribute('aria-current'); return; }
+      if (a.getAttribute('href') === '/') {
+        if (cat) a.removeAttribute('aria-current');
+        else a.setAttribute('aria-current', 'page');
+      } else {
+        a.removeAttribute('aria-current');
+      }
+    });
+  }
+
+  function applyFilters() {
+    /* Se distinguen las piezas de la ciudad filtrada de las piezas generales
+       (tarjetas sin `data-city`). La cita-manifiesto no cuenta como pieza. */
+    var nCity = 0, nGeneral = 0;
+    articles.forEach(function (a) {
+      var hit = articleMatches(a);
+      a.classList.toggle('is-dimmed', !hit);
+      a.classList.toggle('is-match', hit);
+      if (!hit || a.classList.contains('quote-card')) return;
+      if (a.dataset.city) nCity++; else nGeneral++;
+    });
+    var n = nCity + nGeneral;
+
+    /* La categoría "agenda" no tiene tarjetas: resalta el bloque y cuenta los planes */
+    if (state.cat === 'agenda') {
+      agendaEl.classList.add('is-match');
+      agendaEl.classList.remove('pulse'); void agendaEl.offsetWidth; agendaEl.classList.add('pulse');
+      var planes = agendaItems().length;
+      statusText.textContent = 'Mostrando: Agenda de la semana' +
+        (state.city !== 'todos' ? ' · ' + cityName(state.city) : '') +
+        ' · ' + planes + (planes === 1 ? ' plan' : ' planes');
+      status.hidden = false;
+      renderAgenda();
+      return;
+    }
+    agendaEl.classList.remove('is-match');
+
+    if (state.q && !state.cat && state.city === 'todos') {
+      statusText.textContent = n
+        ? 'Resultados para «' + state.qLabel + '» · ' + n + (n === 1 ? ' pieza' : ' piezas')
+        : 'Nada para «' + state.qLabel + '» esta semana';
+      status.hidden = false;
+      renderAgenda();
+      return;
+    }
+
+    var parts = [];
+    if (state.cat) parts.push(names[state.cat]);
+    if (state.city !== 'todos') parts.push(cityName(state.city));
+    if (state.q) parts.push('«' + state.qLabel + '»');
+    if (!parts.length) { status.hidden = true; renderAgenda(); return; }
+
+    if (!n) {
+      /* Combinación sin resultados: hay que decirlo, no dejar un hueco mudo */
+      statusText.textContent = 'Nada de ' + parts.join(' · ') + ' por ahora. Prueba otra combinación o quita el filtro.';
+    } else {
+      var det = ' · ' + n + (n === 1 ? ' pieza' : ' piezas');
+      if (state.city !== 'todos' && nGeneral) {
+        det += ' (' + nCity + ' de ' + cityName(state.city) + ', ' + nGeneral + ' generales)';
+      }
+      statusText.textContent = 'Mostrando: ' + parts.join(' · ') + det;
+    }
+    status.hidden = false;
+    renderAgenda();
+  }
+
+  function clearFilter() {
+    qCards.forEach(function (c) { c.setAttribute('aria-pressed', 'false'); });
+    cityChips.forEach(function (c) { c.setAttribute('aria-pressed', 'false'); });
+    state.cat = null; state.city = 'todos'; state.q = null; state.qLabel = '';
+    agendaState.zone = 'todos';
+    agendaState.day = 'todos';
+    $$('.chip', $('#dayChips')).forEach(function (c) {
+      c.setAttribute('aria-pressed', String(c.dataset.day === 'todos'));
+    });
+    if (ciudadSel) ciudadSel.value = 'todos';
+    fillZones();
+    articles.forEach(function (a) { a.classList.remove('is-dimmed', 'is-match'); });
+    agendaEl.classList.remove('is-match');
+    status.hidden = true;
+    markNav(null);
+    renderAgenda();
+  }
+
+  /* Filtro por ciudad: mueve a la vez la agenda y las tarjetas de la portada */
+  function setCity(id) {
+    state.city = id;
+    agendaState.zone = 'todos';
+    cityChips.forEach(function (c) { c.setAttribute('aria-pressed', String(c.dataset.city === id)); });
+    if (ciudadSel && ciudadSel.value !== id) ciudadSel.value = id;
+    fillZones();
+    applyFilters();
+  }
+
+  qCards.forEach(function (card) {
+    card.addEventListener('click', function () {
+      var already = card.getAttribute('aria-pressed') === 'true';
+      state.cat = already ? null : card.dataset.filter;
+      qCards.forEach(function (c) { c.setAttribute('aria-pressed', String(c === card && !already)); });
+      markNav(state.cat);
+      applyFilters();
+      scrollTo($('#bento'));
+    });
+  });
+  $('#filterReset').addEventListener('click', clearFilter);
+
+  /* Tira de ciudades: al pulsar una se filtra la portada y la agenda */
+  cityChips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      var id = chip.dataset.city;
+      setCity(state.city === id ? 'todos' : id);
+      if (state.city !== 'todos') scrollTo($('#bento'));
+    });
+  });
+
+  /* Enlaces del pie: llevar a la agenda filtrada por esa ciudad */
+  $$('[data-city-link]').forEach(function (a) {
+    a.addEventListener('click', function () { setCity(a.dataset.cityLink); });
+  });
+
+  $$('[data-nav-filter]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      var cat = a.dataset.navFilter;
+      state.cat = (state.cat === cat) ? null : cat;
+      qCards.forEach(function (c) { c.setAttribute('aria-pressed', String(c.dataset.filter === state.cat)); });
+      markNav(state.cat);
+      applyFilters();
+    });
+  });
+
+  $$('[data-search]').forEach(function (form) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var raw = $('input', form).value.trim();
+      if (!raw) { state.q = null; applyFilters(); return; }
+      // En la web real se usa el buscador del SSR (/buscar/<término>), el mismo
+      // que declara el SearchAction del JSON-LD. Abierto como archivo, filtra la portada.
+      if (location.protocol !== 'file:') {
+        location.href = '/buscar/' + encodeURIComponent(raw);
+        return;
+      }
+      state.q = raw.toLowerCase();
+      state.qLabel = raw;
+      state.cat = null;
+      qCards.forEach(function (c) { c.setAttribute('aria-pressed', 'false'); });
+      markNav(null);
+      applyFilters();
+      scrollTo($('#bento'));
+    });
+  });
+
+  /* ---------- Agenda ----------
+     Datos de ejemplo: sustituir por los reales (CMS / JSON / API).
+     offset = días desde hoy · city = id de CITIES · zone = barrio/distrito · cur = moneda */
+  // TODO: sustituir por eventos reales (pendiente decidir: D1 tabla `events` o JSON)
+  // Mientras sea `true`: se avisa de que son planes de ejemplo y NO se muestra el
+  // sello «Verificado in situ» (no se puede afirmar que se verificó algo inventado).
+  // Ponerlo a `false` solo cuando EVENTS tenga eventos reales.
+  var EVENTS_ARE_SAMPLE = true;
+  var EVENTS = [
+    { offset: 0, time: '19:30', title: 'Jam de hip-hop y freestyle en la plaza', venue: 'Plaza del centro', city: 'barcelona', zone: 'Gràcia', price: 'Gratis', cur: 'EUR', verified: true },
+    { offset: 1, time: '18:00', title: 'Mercadillo de ropa de segunda mano', venue: 'Mercado de Sant Antoni (exterior)', city: 'barcelona', zone: 'Sant Antoni', price: 'Entrada libre', cur: 'EUR', verified: true },
+    { offset: 2, time: '12:00', title: 'Ruta de arte urbano a pie', venue: 'Salida: Raval', city: 'barcelona', zone: 'Raval', price: '5 €', cur: 'EUR', verified: true },
+    { offset: 3, time: '11:00', title: 'Taller de fanzines y serigrafía', venue: 'Ateneu del barrio', city: 'barcelona', zone: 'Gràcia', price: '10 €', cur: 'EUR', verified: true },
+
+    { offset: 0, time: '21:00', title: 'Noche de vinilos: soul, funk y rarezas', venue: 'Bar de barrio', city: 'ciudad-mexico', zone: 'Roma Norte', price: 'Gratis', cur: 'MXN', verified: false },
+    { offset: 2, time: '20:00', title: 'Proyección al aire libre + coloquio', venue: 'Centro cívico', city: 'ciudad-mexico', zone: 'Condesa', price: 'Gratis', cur: 'MXN', verified: false },
+
+      { offset: 1, time: '22:30', title: 'Directo: bandas emergentes de la ciudad', venue: 'Sala del barrio', city: 'buenos-aires', zone: 'Palermo', price: '8.000 ARS', cur: 'ARS', verified: true },
+    { offset: 3, time: '18:30', title: 'Sesión de baile social en la calle', venue: 'Plaza del barrio', city: 'buenos-aires', zone: 'Villa Urquiza', price: 'Gratis', cur: 'ARS', verified: true },
+
+    { offset: 0, time: '18:00', title: 'Fado abierto en el patio de un local', venue: 'Casa de fado', city: 'lisboa', zone: 'Alfama', price: 'Entrada libre', cur: 'EUR', verified: true },
+    { offset: 2, time: '16:00', title: 'Feria de vinilos y discos de segunda mano', venue: 'Pátio del barrio', city: 'lisboa', zone: 'Bairro Alto', price: 'Gratis', cur: 'EUR', verified: false },
+
+    { offset: 1, time: '20:00', title: 'Noche de club: bajo y after hours', venue: 'Sala del barrio', city: 'berlin', zone: 'Kreuzberg', price: '12 €', cur: 'EUR', verified: true },
+    { offset: 3, time: '15:00', title: 'Taller de serigrafía en un espacio vecinal', venue: 'Sala vecinal', city: 'berlin', zone: 'Neukölln', price: '15 €', cur: 'EUR', verified: false },
+
+    { offset: 0, time: '19:00', title: 'Jazz en el sótano de una taberna', venue: 'Taberna del barrio', city: 'londres', zone: 'Hackney', price: '10 £', cur: 'GBP', verified: true },
+    { offset: 2, time: '14:00', title: 'Ruta de murals a pie por el sur de la ciudad', venue: 'Salida: mercado', city: 'londres', zone: 'Brixton', price: 'Gratis', cur: 'GBP', verified: true },
+
+    { offset: 1, time: '17:00', title: 'Taller de pintura urbana y muralismo', venue: 'Casa de cultura', city: 'medellin', zone: 'Envigado', price: 'Gratis', cur: 'COP', verified: true },
+      { offset: 3, time: '19:30', title: 'Directo de bandas emergentes', venue: 'Sala del barrio', city: 'medellin', zone: 'Laureles', price: '25.000 COP', cur: 'COP', verified: false },
+
+    { offset: 0, time: '23:00', title: 'Directo en una sala pequeña de Shibuya', venue: 'Sala de Shibuya', city: 'tokio', zone: 'Shibuya', price: '14 000 ¥', cur: 'JPY', verified: true },
+    { offset: 1, time: '13:00', title: 'Recorrido por tiendas de discos de segunda mano', venue: 'Salida: estación', city: 'tokio', zone: 'Shimokitazawa', price: 'Gratis', cur: 'JPY', verified: false },
+
+    { offset: 2, time: '20:00', title: 'Show de afrobeats en un patio', venue: 'Patio del barrio', city: 'lagos', zone: 'Lekki', price: '3 000 ₦', cur: 'NGN', verified: true },
+    { offset: 3, time: '16:00', title: 'Taller de moda y teñido natural', venue: 'Taller del barrio', city: 'lagos', zone: 'Yaba', price: 'Gratis', cur: 'NGN', verified: false }
+  ];
+
+  var dayShort = new Intl.DateTimeFormat('es-ES', { weekday: 'short' });
+  function dayInfo(offset) {
+    var d = new Date(now); d.setDate(d.getDate() + offset);
+    return { num: d.getDate(), wd: dayShort.format(d).replace('.', '') };
+  }
+
+  var chipsEl = $('#dayChips'), listEl = $('#agendaList');
+  var ciudadSel = $('#ciudadSel'), zonaSel = $('#zonaSel');
+
+  /* Select de ciudad: una opción por cada ciudad de la revista */
+  CITIES.forEach(function (c) {
+    var o = document.createElement('option');
+    o.value = c.id; o.textContent = c.name;
+    ciudadSel.appendChild(o);
+  });
+
+  /* Select de barrio: depende de la ciudad elegida */
+  function fillZones() {
+    var zones = [];
+    EVENTS.forEach(function (e) {
+      if ((state.city === 'todos' || e.city === state.city) && zones.indexOf(e.zone) === -1) zones.push(e.zone);
+    });
+    zones.sort();
+    zonaSel.innerHTML = '';
+    var o0 = document.createElement('option');
+    o0.value = 'todos'; o0.textContent = 'Todos los barrios';
+    zonaSel.appendChild(o0);
+    zones.forEach(function (z) {
+      var o = document.createElement('option');
+      o.value = z; o.textContent = z;
+      zonaSel.appendChild(o);
+    });
+    zonaSel.value = 'todos';
+    agendaState.zone = 'todos';
+  }
+  fillZones();
+
+  /* Chips de día */
+  var days = [{ key: 'todos', label: 'Todos' }];
+  [0, 1, 2, 3].forEach(function (o) { var d = dayInfo(o); days.push({ key: String(o), label: o === 0 ? 'Hoy' : d.wd + ' ' + d.num }); });
+  days.forEach(function (d) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'chip'; b.textContent = d.label; b.dataset.day = d.key;
+    b.setAttribute('aria-pressed', String(d.key === agendaState.day));
+    b.addEventListener('click', function () {
+      agendaState.day = d.key;
+      $$('.chip', chipsEl).forEach(function (c) { c.setAttribute('aria-pressed', String(c.dataset.day === agendaState.day)); });
+      renderAgenda();
+      applyFilters();
+    });
+    chipsEl.appendChild(b);
+  });
+
+  ciudadSel.addEventListener('change', function () { setCity(ciudadSel.value); });
+  zonaSel.addEventListener('change', function () { agendaState.zone = zonaSel.value; renderAgenda(); applyFilters(); });
+
+  function agendaItems() {
+    return EVENTS.filter(function (e) {
+      if (agendaState.day !== 'todos' && String(e.offset) !== agendaState.day) return false;
+      if (state.city !== 'todos' && e.city !== state.city) return false;
+      if (agendaState.zone !== 'todos' && e.zone !== agendaState.zone) return false;
+      if (state.q) {
+        var hay = (e.title + ' ' + e.venue + ' ' + e.zone + ' ' + cityName(e.city)).toLowerCase();
+        if (hay.indexOf(state.q) === -1) return false;
+      }
+      return true;
+    });
+  }
+
+  /* Datos de ejemplo: aviso visible y sin sello de verificación */
+  if (EVENTS_ARE_SAMPLE) {
+    var seal = $('.agenda .seal');
+    if (seal) seal.style.display = 'none';
+    var note = document.createElement('p');
+    note.className = 'agenda__sample';
+    note.textContent = 'Agenda en preparación: estos planes son de ejemplo.';
+    listEl.parentNode.insertBefore(note, listEl);
+  }
+
+  /* En móvil la lista no tiene scroll propio: se muestran 5 planes y un botón para el resto */
+  var AGENDA_MOBILE_LIMIT = 5;
+  var agendaExpanded = false;
+  var wideAgenda = window.matchMedia ? window.matchMedia('(min-width: 900px)') : { matches: true };
+
+  function renderAgenda() {
+    var all = agendaItems();
+    var items = all;
+    if (!wideAgenda.matches && !agendaExpanded && all.length > AGENDA_MOBILE_LIMIT) {
+      items = all.slice(0, AGENDA_MOBILE_LIMIT);
+    }
+    if (!all.length) {
+      listEl.innerHTML = '<li class="agenda__empty">No hay planes con esos filtros. Prueba otro día, ciudad o barrio.</li>';
+    } else {
+      listEl.innerHTML = items.map(function (e) {
+        var d = dayInfo(e.offset);
+        return '<li class="event" data-city="' + esc(e.city) + '" data-zone="' + esc(e.zone) + '">' +
+          '<div class="event__date"><b>' + d.num + '</b><span>' + esc(d.wd) + '</span></div>' +
+          '<div><div class="event__where"><b>' + esc(cityName(e.city)) + '</b> · ' + esc(e.zone) + '</div>' +
+          '<h3 class="event__title">' + esc(e.title) + '</h3>' +
+          '<div class="event__info">' + esc(e.time) + ' · ' + esc(e.venue) + '</div>' +
+          '<div class="event__tags"><span class="tag">' + esc(e.zone) + '</span><span class="tag">' + esc(e.price) + '</span>' +
+          (e.verified && !EVENTS_ARE_SAMPLE ? '<span class="tag tag--ok">✓ Verificado in situ</span>' : '') +
+          '</div></div></li>';
+      }).join('');
+      var rest = all.length - items.length;
+      if (rest > 0) {
+        listEl.innerHTML += '<li class="agenda__more-wrap"><button class="btn btn--sm agenda__more" type="button">Ver ' +
+          rest + (rest === 1 ? ' plan más' : ' planes más') + '</button></li>';
+        $('.agenda__more', listEl).addEventListener('click', function () {
+          agendaExpanded = true;
+          renderAgenda();
+        });
+      }
+    }
+    $('#agendaCount').textContent = all.length + (all.length === 1 ? ' plan' : ' planes') +
+      (EVENTS_ARE_SAMPLE ? ' de ejemplo' : '');
+  }
+  if (wideAgenda.addEventListener) wideAgenda.addEventListener('change', renderAgenda);
+  renderAgenda();
+
+  /* ---------- Schema.org Event (agenda) ----------
+     Solo publicar eventos reales: Google penaliza datos estructurados falsos.
+     DESACTIVADO mientras EVENTS sean de ejemplo. Para activarlo, añadir
+     `injectEventSchema();` tras esta función. */
+  function injectEventSchema() {
+    var graph = EVENTS.map(function (e) {
+      var d = new Date(now); d.setDate(d.getDate() + e.offset);
+      var p = e.time.split(':'); d.setHours(+p[0], +p[1], 0, 0);
+      var free = /gratis|libre/i.test(e.price);
+      var price = free ? '0' : (e.price.match(/[\d,.]+/) || ['0'])[0].replace(/,/g, '.');
+      return {
+        '@type': 'Event',
+        name: e.title,
+        startDate: d.toISOString(),
+        eventStatus: 'https://schema.org/EventScheduled',
+        eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+        location: {
+          '@type': 'Place',
+          name: e.venue,
+          address: {
+            '@type': 'PostalAddress',
+            addressLocality: cityName(e.city),
+            addressRegion: e.zone,
+            addressCountry: cityCountry(e.city)
+          }
+        },
+        isAccessibleForFree: free,
+        offers: { '@type': 'Offer', price: price, priceCurrency: e.cur || 'EUR', availability: 'https://schema.org/InStock', url: 'https://efectobuenaonda.com/#agenda' },
+        organizer: { '@type': 'Organization', name: e.venue },
+        description: e.title + ' · ' + e.zone + ', ' + cityName(e.city)
+      };
+    });
+    var s = document.createElement('script');
+    s.type = 'application/ld+json'; s.id = 'agenda-schema';
+    s.textContent = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph });
+    document.head.appendChild(s);
+  }
+  // injectEventSchema(); // TODO: reactivar solo con eventos reales (y con datos reales)
+
+  /* ---------- Schema.org FAQPage (generado desde el HTML visible) ---------- */
+  (function injectFaqSchema() {
+    var items = $$('.faq-item').map(function (d) {
+      return {
+        '@type': 'Question',
+        name: $('summary', d).textContent.trim(),
+        acceptedAnswer: { '@type': 'Answer', text: $('.faq-item__a', d).textContent.trim() }
+      };
+    });
+    var s = document.createElement('script');
+    s.type = 'application/ld+json';
+    s.textContent = JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: items });
+    document.head.appendChild(s);
+  })();
+
+  /* ---------- Newsletter → /api/newsletter (Mailjet) → /gracias ---------- */
+  var THANKS_URL = '/gracias';
+  // Solo se simula al abrir el archivo suelto (file://). Con `wrangler pages dev`
+  // (localhost) sí se llama a la API real para poder probar el alta.
+  var isLocal = location.protocol === 'file:';
+
+  /* Ciudades marcadas por el lector (opcional): llegan a la API en el campo `cities`. */
+  function selectedCities() {
+    return $$('#nlCities input:checked').map(function (i) { return i.value; });
+  }
+
+  // TODO: Activar tras crear sociedad — con el boletín oculto #nlForm no existe.
+  if ($('#nlForm')) $('#nlForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var input = $('#nlEmail'), consent = $('#nlConsent'), wrap = $('#nlConsentWrap');
+    var msg = $('#nlMsg'), btn = $('#nlBtn');
+    var email = input.value.trim();
+
+    msg.classList.remove('is-error'); wrap.classList.remove('is-error');
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+      msg.classList.add('is-error'); msg.textContent = 'Revisa el correo: parece que falta algo.'; input.focus(); return;
+    }
+    if (!consent.checked) {
+      msg.classList.add('is-error'); wrap.classList.add('is-error');
+      msg.textContent = 'Necesitamos tu permiso para enviarte el boletín.'; consent.focus(); return;
+    }
+
+    btn.disabled = true; btn.textContent = 'Enviando…'; msg.textContent = '';
+    var goThanks = function () { location.href = THANKS_URL + '?alta=ok'; };
+
+    // En local no existe la API de Cloudflare: simulamos el alta para poder revisar el flujo.
+    if (isLocal) { setTimeout(goThanks, 400); return; }
+
+    fetch('/api/newsletter', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        email: email,
+        consent: true,
+        consentDate: new Date().toISOString(),
+        source: 'home',
+        cities: selectedCities()
+      })
+    }).then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      goThanks();
+    }).catch(function () {
+      msg.classList.add('is-error');
+      msg.textContent = 'No hemos podido apuntarte ahora. Inténtalo de nuevo en un momento.';
+      btn.disabled = false; btn.textContent = 'Suscribirme';
+    });
+  });
+
+  /* ---------- CTA fijo móvil: se oculta cuando ya ves la agenda, el boletín o el pie ---------- */
+  var mcta = $('#mobileCta');
+  if ('IntersectionObserver' in window && mcta) {
+    var visible = new Set();
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) visible.add(en.target); else visible.delete(en.target); });
+      mcta.classList.toggle('is-hidden', visible.size > 0);
+    }, { threshold: 0.15 });
+    ['#newsletter', '.footer', '.hero__ctas'].forEach(function (sel) { var el = $(sel); if (el) io.observe(el); });
+  }
+
+  /* ---------- Efecto press en táctil ---------- */
+  $$('.btn').forEach(function (b) {
+    b.addEventListener('touchstart', function () { b.classList.add('is-pressed'); }, { passive: true });
+    b.addEventListener('touchend', function () { setTimeout(function () { b.classList.remove('is-pressed'); }, 120); });
+  });
+})();
+</script>
+</body>
+</html>

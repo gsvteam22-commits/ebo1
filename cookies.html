@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de cookies — Efecto Buena Onda</title>
+<meta name="description" content="Qué cookies usa Efecto Buena Onda, para qué sirven y cómo aceptarlas, rechazarlas o cambiar de opinión.">
+<!-- Sin datos pendientes: indexable. (privacidad y aviso legal siguen en noindex hasta completar los datos del titular) -->
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://efectobuenaonda.com/cookies">
+<meta name="theme-color" content="#1D3C4E">
+<link rel="icon" type="image/svg+xml" href="/img/ebo-logo-petroleo.svg">
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem('ebo-theme');
+      if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
+  })();
+</script>
+<!-- Fuentes alojadas en /fonts/ (OFL). Sin peticiones a Google: más rápido y sin enviar la IP a terceros. -->
+<link rel="preload" href="/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face { font-family: 'Fraunces'; font-style: italic; font-weight: 400 600; font-display: swap; src: url('/fonts/fraunces-italic-var.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Fraunces'; font-style: normal; font-weight: 400 800; font-display: swap; src: url('/fonts/fraunces-var.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Space Mono'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/space-mono-400.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Space Mono'; font-style: normal; font-weight: 700; font-display: swap; src: url('/fonts/space-mono-700.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Syne'; font-style: normal; font-weight: 600 800; font-display: swap; src: url('/fonts/syne-var.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+</style>
+<style>
+  :root {
+    --orange: #F27921; --petrol: #1D3C4E; --paper: #FAF8F5; --acid: #D9F99D;
+    --bg: var(--paper); --card: #fff; --text: var(--petrol); --muted: #4B6576;
+    --line: var(--petrol); --shadow: var(--petrol); --orange-text: #B8520E;
+    --f-serif: 'Fraunces', Georgia, serif; --f-sans: 'Syne', 'Arial Black', sans-serif; --f-mono: 'Space Mono', monospace;
+  }
+  [data-theme="dark"] {
+    --bg: #11222C; --card: #162D3A; --text: var(--paper); --muted: #A9BDC9;
+    --line: var(--paper); --shadow: var(--orange); --orange-text: var(--orange);
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--f-serif); font-size: 1.0625rem; line-height: 1.65; }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+  .top { border-bottom: 2px solid var(--line); padding: 14px 18px; display: flex; align-items: center; gap: 12px; text-decoration: none; }
+  .top .logo { width: 48px; height: 48px; flex: none; }
+  .top .logo--dark { display: none; }
+  [data-theme="dark"] .top .logo--light { display: none; }
+  [data-theme="dark"] .top .logo--dark { display: block; }
+  .top b { font-weight: 600; font-size: 1.35rem; }
+  main { max-width: 780px; margin: 0 auto; padding: 40px 18px 64px; }
+  .kicker { font-family: var(--f-mono); font-size: .74rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--orange-text); }
+  h1 { margin: 8px 0 6px; font-weight: 600; font-size: clamp(2rem, 6vw, 3rem); line-height: 1.05; letter-spacing: -.02em; }
+  .updated { font-family: var(--f-mono); font-size: .74rem; color: var(--muted); margin: 0 0 28px; }
+  h2 { font-family: var(--f-sans); font-weight: 800; text-transform: uppercase; font-size: 1.05rem; letter-spacing: .02em; margin: 36px 0 10px; padding-top: 14px; border-top: 2px solid var(--line); }
+  p, li { margin: 0 0 12px; }
+  ul { padding-left: 1.2em; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0 16px; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 10px; border: 2px solid var(--line); }
+  th { font-family: var(--f-mono); font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; background: var(--card); }
+  .table-wrap { overflow-x: auto; }
+  .pendiente { background: var(--acid); color: var(--petrol); font-family: var(--f-mono); font-size: .85em; font-weight: 700; padding: 0 4px; }
+  .box { border: 2px solid var(--line); background: var(--card); box-shadow: 6px 6px 0 var(--shadow); padding: 18px 20px; margin: 0 0 28px; }
+  .box p:last-child { margin: 0; }
+  footer { border-top: 2px solid var(--line); padding: 16px 18px; font-family: var(--f-mono); font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); display: flex; flex-wrap: wrap; gap: 8px 18px; justify-content: space-between; }
+  footer nav { display: flex; gap: 14px; flex-wrap: wrap; }
+</style>
+</head>
+<body>
+<a class="top" href="/" aria-label="Volver a Efecto Buena Onda">
+  <img class="logo logo--light" src="/img/ebo-logo-petroleo.svg" alt="" width="48" height="48">
+  <img class="logo logo--dark" src="/img/ebo-logo-blanco.svg" alt="" width="48" height="48">
+  <b>Efecto Buena Onda</b>
+</a>
+
+<main>
+  <span class="kicker">Legal</span>
+  <h1>Política de cookies</h1>
+  <p class="updated">Última actualización: 27 de noviembre de 2026</p>
+
+  <div class="box">
+    <p><strong>En resumen:</strong> sin tu permiso solo usamos lo imprescindible para que la web funcione. La analítica de Google (Tag Manager y Analytics 4) <strong>no se carga hasta que la aceptas</strong>, y puedes cambiar de opinión cuando quieras.</p>
+  </div>
+
+  <h2>1. Qué son</h2>
+  <p>Las cookies y tecnologías parecidas (como el almacenamiento local del navegador) son pequeños archivos o datos que una web guarda en tu dispositivo para recordar información entre visitas.</p>
+
+  <h2>2. Qué usamos</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Nombre</th><th>De quién</th><th>Tipo</th><th>Para qué</th><th>Duración</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><code>ebo-theme</code> (almacenamiento local)</td>
+          <td>Efecto Buena Onda</td>
+          <td>Técnica, exenta de consentimiento</td>
+          <td>Recordar si prefieres el modo claro u oscuro</td>
+          <td>Hasta que borres los datos del navegador</td>
+        </tr>
+        <tr>
+          <td><code>ebo_consent</code> (almacenamiento local)</td>
+          <td>Efecto Buena Onda</td>
+          <td>Técnica, exenta de consentimiento</td>
+          <td>Recordar lo que elegiste en el aviso de cookies</td>
+          <td>180 días. Pasado ese plazo te volvemos a preguntar.</td>
+        </tr>
+        <tr>
+          <td><code>_ga</code>, <code>_ga_*</code></td>
+          <td>Google Analytics 4 (vía Google Tag Manager)</td>
+          <td>Analítica. <strong>Solo con tu consentimiento</strong></td>
+          <td>Saber cuántas personas visitan la web y qué páginas leen, de forma agregada</td>
+          <td>Hasta 2 años</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Usamos además <strong>Cloudflare Web Analytics</strong> para contar visitas de forma agregada. No instala cookies, no guarda nada en tu dispositivo y no te identifica, así que funciona sin necesidad de consentimiento.</p>
+
+  <h2>3. Contenido de terceros</h2>
+  <p>Las tipografías están alojadas en nuestro propio servidor. Las fotografías (Unsplash) se cargan desde los servidores de Unsplash: no instalan cookies, pero tu navegador les envía tu dirección IP al pedirlas. Más detalle en la <a href="/privacidad">política de privacidad</a>.</p>
+  <p>Si un artículo incluye comentarios (Giscus, alojado en GitHub) o vídeos y listas de reproducción incrustados, esos servicios pueden instalar sus propias cookies cuando interactúas con ellos.</p>
+
+  <h2>4. Cómo aceptarlas, rechazarlas o cambiar de opinión</h2>
+  <p>La primera vez que entras te preguntamos con un aviso. Puedes aceptar o rechazar la analítica con la misma facilidad.</p>
+  <p>La portada y las páginas legales no usan cookies de analítica, así que en ellas no hay nada que aceptar. En las páginas de los artículos te preguntamos con un aviso la primera vez; para cambiar tu elección más tarde, usa el enlace <strong>«Configurar cookies»</strong> del pie de esas páginas.</p>
+  <p>También puedes borrar o bloquear las cookies desde tu navegador:
+    <a href="https://support.google.com/chrome/answer/95647" rel="noopener">Chrome</a>,
+    <a href="https://support.mozilla.org/es/kb/Borrar%20cookies" rel="noopener">Firefox</a>,
+    <a href="https://support.apple.com/es-es/guide/safari/sfri11471/mac" rel="noopener">Safari</a>,
+    <a href="https://support.microsoft.com/es-es/microsoft-edge/eliminar-las-cookies-en-microsoft-edge-63947406-40ac-c3b8-57b9-2a946a29ae09" rel="noopener">Edge</a>.
+  </p>
+
+  <h2>5. Cambios</h2>
+  <p>Si añadimos o quitamos cookies, actualizaremos esta tabla y la fecha de arriba.</p>
+</main>
+
+<footer>
+  <span>© <span id="y"></span> Efecto Buena Onda</span>
+  <nav aria-label="Legal"><a href="/aviso-legal">Aviso legal</a><a href="/privacidad">Privacidad</a><a href="/cookies" aria-current="page">Cookies</a></nav>
+</footer>
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>

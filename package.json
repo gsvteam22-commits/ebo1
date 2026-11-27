@@ -1,0 +1,17 @@
+{
+  "name": "ebo1",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Efecto Buena Onda — revista digital de cultura urbana",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/functions.test.mjs && node tests/home.test.mjs && node tests/migration.test.mjs",
+    "test:functions": "node tests/functions.test.mjs",
+    "test:home": "node tests/home.test.mjs",
+    "test:migration": "node tests/migration.test.mjs",
+    "migrate:articles": "node scripts/migrate-articles.mjs"
+  },
+  "devDependencies": {
+    "jsdom": "^26.0.0"
+  }
+}

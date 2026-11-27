@@ -1,0 +1,13 @@
+# robots.txt — Efecto Buena Onda
+# La revista es de alcance internacional: no se restringe a ninguna ciudad.
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /offline.html
+
+# /gracias lleva <meta name="robots" content="noindex, follow">.
+# No se bloquea con Disallow a propósito: si se bloquea, el buscador no ve la
+# etiqueta y puede indexar la URL por enlaces externos.
+
+Sitemap: https://efectobuenaonda.com/sitemap.xml

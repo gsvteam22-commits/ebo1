@@ -1,0 +1,72 @@
+# Cabeceras de Cloudflare Pages
+# Si cambias un archivo de /img/ manteniendo el nombre, cambia también la URL (?v=2):
+# la caché del navegador dura 30 días.
+#
+# HSTS sin `preload` a propósito: entrar en la lista de precarga de los navegadores
+# cuesta meses deshacerlo. Añadirlo solo cuando el dominio y todos sus subdominios
+# lleven tiempo estables con HTTPS. (Revisar también el HSTS del panel de Cloudflare:
+# SSL/TLS > Edge Certificates, que hoy añade `preload` por su cuenta.)
+#
+# CSP estricta SOLO en las páginas nuevas (portada, gracias y legales): 'unsafe-inline'
+# es necesario porque su CSS y JS van en línea, y GTM se carga solo tras aceptar
+# cookies. Las páginas de artículo usan el diseño antiguo (main.html), que incrusta
+# YouTube, Spotify, TikTok, Instagram, X y Giscus: una CSP general las rompería.
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  X-Frame-Options: SAMEORIGIN
+  Cross-Origin-Opener-Policy: same-origin-allow-popups
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+
+/
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: https:; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.googletagmanager.com https://cloudflareinsights.com; frame-src https://giscus.app https://*.github.com; base-uri 'self'; form-action 'self'; object-src 'none'
+
+/gracias
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: https:; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.googletagmanager.com https://cloudflareinsights.com; base-uri 'self'; form-action 'self'; object-src 'none'
+  X-Robots-Tag: noindex, follow
+
+/privacidad
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: https:; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.googletagmanager.com https://cloudflareinsights.com; base-uri 'self'; form-action 'self'; object-src 'none'
+
+/aviso-legal
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: https:; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.googletagmanager.com https://cloudflareinsights.com; base-uri 'self'; form-action 'self'; object-src 'none'
+
+/cookies
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: https:; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.googletagmanager.com https://cloudflareinsights.com; base-uri 'self'; form-action 'self'; object-src 'none'
+
+/img/*
+  Cache-Control: public, max-age=2592000
+
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/admin/*
+  X-Robots-Tag: noindex, nofollow
+
+# --- Reglas de la web anterior (main.html, PWA y API) ---
+
+# main.html lo usa el SSR como plantilla de los artículos: nunca cachear en el edge
+/main.html
+  Cache-Control: no-store, must-revalidate
+
+/articulo/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/data.js
+  Cache-Control: public, max-age=3600, must-revalidate
+/script.js
+  Cache-Control: public, max-age=3600, must-revalidate
+/style.css
+  Cache-Control: public, max-age=3600, must-revalidate
+/cookies.js
+  Cache-Control: public, max-age=3600, must-revalidate
+
+# El service worker nunca debe cachearse (rompe las actualizaciones)
+/sw.js
+  Cache-Control: no-cache, no-store, must-revalidate
+
+# Endpoints dinámicos
+/api/*
+  Cache-Control: no-store

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad — Efecto Buena Onda</title>
+<!-- TODO: Activar tras crear sociedad — versión con boletín:
+  <meta name="description" content="Cómo trata Efecto Buena Onda tus datos personales: boletín, contacto, derechos y proveedores.">
+  -->
+  <meta name="description" content="Cómo trata Efecto Buena Onda tus datos personales: contacto, derechos y proveedores.">
+<!-- noindex mientras queden datos [PENDIENTE]. Cambiar a "index, follow" al completarlos. -->
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://efectobuenaonda.com/privacidad">
+<meta name="theme-color" content="#1D3C4E">
+<link rel="icon" type="image/svg+xml" href="/img/ebo-logo-petroleo.svg">
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem('ebo-theme');
+      if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
+  })();
+</script>
+<!-- Fuentes alojadas en /fonts/ (OFL). Sin peticiones a Google: más rápido y sin enviar la IP a terceros. -->
+<link rel="preload" href="/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face { font-family: 'Fraunces'; font-style: italic; font-weight: 400 600; font-display: swap; src: url('/fonts/fraunces-italic-var.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Fraunces'; font-style: normal; font-weight: 400 800; font-display: swap; src: url('/fonts/fraunces-var.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Space Mono'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/space-mono-400.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Space Mono'; font-style: normal; font-weight: 700; font-display: swap; src: url('/fonts/space-mono-700.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Syne'; font-style: normal; font-weight: 600 800; font-display: swap; src: url('/fonts/syne-var.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+</style>
+<style>
+  :root {
+    --orange: #F27921; --petrol: #1D3C4E; --paper: #FAF8F5; --acid: #D9F99D;
+    --bg: var(--paper); --card: #fff; --text: var(--petrol); --muted: #4B6576;
+    --line: var(--petrol); --shadow: var(--petrol); --orange-text: #B8520E;
+    --f-serif: 'Fraunces', Georgia, serif; --f-sans: 'Syne', 'Arial Black', sans-serif; --f-mono: 'Space Mono', monospace;
+  }
+  [data-theme="dark"] {
+    --bg: #11222C; --card: #162D3A; --text: var(--paper); --muted: #A9BDC9;
+    --line: var(--paper); --shadow: var(--orange); --orange-text: var(--orange);
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--f-serif); font-size: 1.0625rem; line-height: 1.65; }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+  .top { border-bottom: 2px solid var(--line); padding: 14px 18px; display: flex; align-items: center; gap: 12px; text-decoration: none; }
+  .top .logo { width: 48px; height: 48px; flex: none; }
+  .top .logo--dark { display: none; }
+  [data-theme="dark"] .top .logo--light { display: none; }
+  [data-theme="dark"] .top .logo--dark { display: block; }
+  .top b { font-weight: 600; font-size: 1.35rem; }
+  main { max-width: 780px; margin: 0 auto; padding: 40px 18px 64px; }
+  .kicker { font-family: var(--f-mono); font-size: .74rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--orange-text); }
+  h1 { margin: 8px 0 6px; font-weight: 600; font-size: clamp(2rem, 6vw, 3rem); line-height: 1.05; letter-spacing: -.02em; }
+  .updated { font-family: var(--f-mono); font-size: .74rem; color: var(--muted); margin: 0 0 28px; }
+  h2 { font-family: var(--f-sans); font-weight: 800; text-transform: uppercase; font-size: 1.05rem; letter-spacing: .02em; margin: 36px 0 10px; padding-top: 14px; border-top: 2px solid var(--line); }
+  p, li { margin: 0 0 12px; }
+  ul { padding-left: 1.2em; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0 16px; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 10px; border: 2px solid var(--line); }
+  th { font-family: var(--f-mono); font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; background: var(--card); }
+  .table-wrap { overflow-x: auto; }
+  .pendiente { background: var(--acid); color: var(--petrol); font-family: var(--f-mono); font-size: .85em; font-weight: 700; padding: 0 4px; }
+  .box { border: 2px solid var(--line); background: var(--card); box-shadow: 6px 6px 0 var(--shadow); padding: 18px 20px; margin: 0 0 28px; }
+  .box p:last-child { margin: 0; }
+  footer { border-top: 2px solid var(--line); padding: 16px 18px; font-family: var(--f-mono); font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); display: flex; flex-wrap: wrap; gap: 8px 18px; justify-content: space-between; }
+  footer nav { display: flex; gap: 14px; flex-wrap: wrap; }
+</style>
+</head>
+<body>
+<a class="top" href="/" aria-label="Volver a Efecto Buena Onda">
+  <img class="logo logo--light" src="/img/ebo-logo-petroleo.svg" alt="" width="48" height="48">
+  <img class="logo logo--dark" src="/img/ebo-logo-blanco.svg" alt="" width="48" height="48">
+  <b>Efecto Buena Onda</b>
+</a>
+
+<main>
+  <span class="kicker">Legal</span>
+  <h1>Política de privacidad</h1>
+  <p class="updated">Última actualización: 27 de noviembre de 2026</p>
+
+  <div class="box">
+    <!-- TODO: Activar tras crear sociedad — versión con boletín:
+  <p><strong>En resumen:</strong> solo guardamos tu correo si te suscribes al boletín o nos escribes. Lo usamos para eso y nada más, no lo vendemos y puedes borrarlo cuando quieras escribiendo a <a href="mailto:hola@efectobuenaonda.com">hola@efectobuenaonda.com</a> o con el enlace de baja de cada boletín.</p>
+  -->
+  <p><strong>En resumen:</strong> solo guardamos tu correo si nos escribes. Lo usamos para responderte y nada más, no lo vendemos y puedes pedir que lo borremos cuando quieras escribiendo a <a href="mailto:hola@efectobuenaonda.com">hola@efectobuenaonda.com</a>.</p>
+  </div>
+
+  <h2>1. Quién es el responsable</h2>
+  <ul>
+    <li><strong>Titular:</strong> <span class="pendiente">[PENDIENTE: nombre y apellidos o razón social]</span></li>
+    <li><strong>NIF/CIF:</strong> <span class="pendiente">[PENDIENTE]</span></li>
+    <li><strong>Domicilio:</strong> <span class="pendiente">[PENDIENTE: dirección postal]</span>, Barcelona (España)</li>
+    <li><strong>Correo de contacto:</strong> <a href="mailto:hola@efectobuenaonda.com">hola@efectobuenaonda.com</a></li>
+  </ul>
+
+  <h2>2. Qué datos tratamos y para qué</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Cuándo</th><th>Datos</th><th>Para qué</th><th>Base legal</th><th>Cuánto tiempo</th></tr></thead>
+      <tbody>
+        <!-- TODO: Activar tras crear sociedad — tratamiento del boletín
+        <tr>
+          <td>Te suscribes al boletín</td>
+          <td>Correo electrónico, ciudades que te interesan (opcional), fecha y origen del consentimiento</td>
+          <td>Enviarte el boletín semanal y la agenda de las ciudades que elijas</td>
+          <td>Tu consentimiento (art. 6.1.a RGPD)</td>
+          <td>Hasta que te des de baja. Después conservamos la prueba del consentimiento el tiempo necesario para atender posibles reclamaciones.</td>
+        </tr>
+        -->
+        <tr>
+          <td>Nos escribes por correo</td>
+          <td>Tu dirección y lo que nos cuentes</td>
+          <td>Responderte (lo hacemos en un máximo de 48 horas laborables)</td>
+          <td>Tu consentimiento y nuestro interés legítimo en atenderte (art. 6.1.a y 6.1.f RGPD)</td>
+          <td>Mientras dure la conversación y, como máximo, un año después</td>
+        </tr>
+        <tr>
+          <td>Navegas por la web</td>
+          <td>Datos técnicos de la conexión (dirección IP, navegador)</td>
+          <td>Servir la web, protegerla de ataques y medir visitas de forma agregada</td>
+          <td>Interés legítimo (art. 6.1.f RGPD)</td>
+          <td>Según los plazos de cada proveedor (punto 4)</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p>No tomamos decisiones automatizadas ni elaboramos perfiles con tus datos.</p>
+
+  <h2>3. A quién se los comunicamos</h2>
+  <!-- TODO: Activar tras crear sociedad — versión con boletín:
+  <p>No vendemos ni cedemos tus datos. Solo acceden a ellos los proveedores que necesitamos para que la web y el boletín funcionen, como encargados del tratamiento y con contrato que les obliga a protegerlos.</p>
+  -->
+  <p>No vendemos ni cedemos tus datos. Solo acceden a ellos los proveedores que necesitamos para que la web funcione, como encargados del tratamiento y con contrato que les obliga a protegerlos.</p>
+
+  <h2>4. Proveedores</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Proveedor</th><th>Para qué</th><th>Dónde</th></tr></thead>
+      <tbody>
+        <!-- TODO: Activar tras crear sociedad — <tr><td>Mailjet (Sinch Mailjet SAS)</td><td>Envío del boletín y gestión de suscriptores</td><td>Unión Europea</td></tr> -->
+        <tr><td>Cloudflare, Inc.</td><td>Alojamiento, seguridad y estadísticas de visitas sin cookies (Cloudflare Web Analytics)</td><td>EE. UU. y red mundial. Transferencias amparadas en el Marco de Privacidad de Datos UE-EE. UU. y cláusulas contractuales tipo.</td></tr>
+        <tr><td>Unsplash</td><td>Fotografías de la web. Al cargarlas, tu navegador envía tu IP a Unsplash.</td><td>EE. UU. y red mundial</td></tr>
+        <tr><td>Google (Tag Manager y Analytics 4)</td><td>Estadísticas detalladas de uso. <strong>Solo se activan si aceptas las cookies de analítica.</strong></td><td>EE. UU. (Marco de Privacidad de Datos UE-EE. UU.)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>5. Tus derechos</h2>
+  <p>Puedes ejercer en cualquier momento tus derechos de <strong>acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad</strong>, y retirar tu consentimiento sin que eso afecte a lo hecho antes. Escríbenos a <a href="mailto:hola@efectobuenaonda.com">hola@efectobuenaonda.com</a> indicando qué derecho quieres ejercer; te responderemos en el plazo máximo de un mes.</p>
+  <!-- TODO: Activar tras crear sociedad — <p>Para darte de baja del boletín basta con pulsar el enlace que aparece al final de cada envío.</p> -->
+  <p>Si crees que no hemos tratado bien tus datos, puedes reclamar ante la <a href="https://www.aepd.es" rel="noopener">Agencia Española de Protección de Datos</a>.</p>
+
+  <h2>6. Menores</h2>
+  <!-- TODO: Activar tras crear sociedad — versión con boletín:
+  <p>El boletín no está dirigido a menores de 14 años. Si tienes menos de esa edad, no te suscribas sin permiso de tu madre, padre o tutor.</p>
+  -->
+  <p>No recogemos a sabiendas datos de menores de 14 años. Si tienes menos de esa edad, no nos envíes datos personales sin permiso de tu madre, padre o tutor.</p>
+
+  <h2>7. Cookies</h2>
+  <p>Lo explicamos en la <a href="/cookies">política de cookies</a>.</p>
+
+  <h2>8. Cambios</h2>
+  <!-- TODO: Activar tras crear sociedad — versión con boletín:
+  <p>Si cambiamos esta política lo indicaremos en esta página con una nueva fecha de actualización. Si el cambio afecta a cómo usamos tu correo, te avisaremos en el boletín.</p>
+  -->
+  <p>Si cambiamos esta política lo indicaremos en esta página con una nueva fecha de actualización.</p>
+</main>
+
+<footer>
+  <span>© <span id="y"></span> Efecto Buena Onda</span>
+  <nav aria-label="Legal"><a href="/aviso-legal">Aviso legal</a><a href="/privacidad" aria-current="page">Privacidad</a><a href="/cookies">Cookies</a></nav>
+</footer>
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
